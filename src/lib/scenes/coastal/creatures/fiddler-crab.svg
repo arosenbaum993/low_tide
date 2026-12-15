@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40">
-  <ellipse cx="32" cy="40" rx="24" ry="3" fill="#2b2b3a" opacity="0.16"/>
-  <!-- Legs, four each side. -->
-  <path d="M18 28 L 8 34 L 6 40 L 9 40 L 11 36 L 19 31 Z M18 31 L 11 38 L 11 40 L 14 40 L 15 38 L 20 33 Z M40 28 L 48 33 L 50 40 L 53 40 L 51 32 L 41 26 Z M40 31 L 45 37 L 45 40 L 48 40 L 48 36 L 41 29 Z" fill="#8a6a4f"/>
-  <!-- The carapace. -->
-  <path d="M17 30 C 15 22, 20 17, 32 17 C 44 17, 49 22, 47 30 C 44 34, 20 34, 17 30 Z" fill="#8a6a4f"/>
-  <path d="M19 24 C 22 19, 42 19, 45 24 C 38 22, 26 22, 19 24 Z" fill="#c48e74"/>
-  <path d="M17 30 C 20 34, 44 34, 47 30 C 44 31, 20 31, 17 30 Z" fill="#2b2b3a" opacity="0.25"/>
-  <!-- Eyestalks. -->
-  <rect x="25" y="9" width="2.4" height="10" rx="1.2" fill="#8a6a4f"/>
-  <rect x="36.6" y="9" width="2.4" height="10" rx="1.2" fill="#8a6a4f"/>
-  <circle cx="26.2" cy="9" r="3" fill="#2b2b3a"/>
-  <circle cx="25.4" cy="8.2" r="0.9" fill="#ffffff"/>
-  <circle cx="37.8" cy="9" r="3" fill="#2b2b3a"/>
-  <circle cx="37" cy="8.2" r="0.9" fill="#ffffff"/>
-  <!-- The little claw, and the famous big one. -->
-  <path d="M18 26 C 13 25, 11 21, 13 18 C 15 17, 17 19, 17 22 Z" fill="#c48e74"/>
-  <path d="M46 26 C 50 26, 52 22, 52 18 L 50 16 C 49 20, 48 22, 45 23 Z" fill="#e6c79a"/>
-  <path d="M50 18 C 50 8, 58 4, 63 8 C 64 12, 62 18, 56 20 C 54 21, 51 20, 50 18 Z" fill="#f4f1de"/>
-  <path d="M52 17 C 55 14, 59 12, 62 11 C 61 15, 58 18, 55 19 Z" fill="#ffd166" opacity="0.55"/>
-  <path d="M50 18 C 51 20, 54 21, 56 20 C 62 18, 64 12, 63 8 C 62 14, 58 17, 50 18 Z" fill="#2b2b3a" opacity="0.15"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 69">
+  <ellipse cx="64" cy="69" rx="54" ry="4" fill="#2b2b3a" opacity="0.18"/>
+  <path d="M46 44L17 42Q-9 48 6 55L20 49 43 52ZM71 48L104 41 119 48 116 54 102 48 72 55Z" fill="#c48e74"/>
+  <path d="M46 44L17 42Q-9 48 6 55L20 49 43 52ZM71 48L104 41 119 48 116 54 102 48 72 55Z" fill="#2b2b3a" opacity="0.28"/>
+  <path d="M51 46L22 49 11 67 16 69 27 55 40 55 30 61 28 69H33L38 64 52 58ZM67 50L95 47 109 66 105 69 92 54 84 56 92 63 93 69H88L82 64 66 58Z" fill="#c48e74"/>
+  <path d="M5 29L26 30 22 25 31 25 30 21Q51 12 80 21L87 26 92 25 90 31 102 32 86 48Q62 65 36 49Z" fill="#b95a3f"/>
+  <path d="M27 32Q45 16 75 23L60 25 66 28 44 27 49 30Z" fill="#ff9f5a"/>
+  <path d="M5 29Q55 55 102 32L86 48Q62 65 36 49Z" fill="#2b2b3a" opacity="0.2"/>
+  <path d="M36 45Q60 53 85 44Q65 61 36 45" fill="#f4f1de"/>
+  <path d="M49 32l-1 -16h10l-1 16Z" fill="#b95a3f"/>
+  <circle cx="53" cy="17" r="8" fill="#b95a3f"/>
+  <circle cx="53" cy="17" r="5" fill="#2b2b3a"/>
+  <circle cx="51.4" cy="15.2" r="1.25" fill="#ffffff"/>
+  <path d="M72 32l-1 -16h10l-1 16Z" fill="#b95a3f"/>
+  <circle cx="76" cy="17" r="8" fill="#b95a3f"/>
+  <circle cx="76" cy="17" r="5" fill="#2b2b3a"/>
+  <circle cx="74.4" cy="15.2" r="1.25" fill="#ffffff"/>
+  <path d="M37 45Q19 49 10 31L17 26 39 37ZM80 42L106 25 115 34Q105 51 80 49Z" fill="#c48e74"/>
+  <path d="M23 30Q0 42 0 17L4 6 12 21 24 11Q32 21 23 30" fill="#c48e74"/>
+  <path d="M0 17L4 6 10 17ZM15 19L24 11 26 18Z" fill="#ff9f5a"/>
+  <path d="M101 43Q78 38 91 12L102 0 103 20Q114 18 123 3C135 21 122 45 101 43" fill="#ff9f5a"/>
+  <path d="M91 12L102 0 103 16ZM112 15L123 3 126 13Z" fill="#f4f1de"/>
+  <path d="M90 30Q111 43 127 16Q124 45 101 43Q94 42 90 30" fill="#2b2b3a" opacity="0.2"/>
 </svg>

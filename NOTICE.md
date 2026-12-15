@@ -19,3 +19,4 @@ Changes made for McIntosh County Schools (December 2026):
   photo are removed), and support contacts.
 - Hosted on GitHub Pages under `/low_tide` (`.github/workflows/pages.yml`,
   `BASE_PATH` in `vite.config.ts`). No analytics are included.
+- Redrew the Coastal McIntosh backdrop, ambient scenery and all 17 Creatures.

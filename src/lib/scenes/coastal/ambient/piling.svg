@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 120">
-  <!-- What is left of an old dock: three weathered pilings standing in the
-       water, drawn from the waterline up. -->
-  <rect x="4" y="34" width="13" height="86" rx="3" fill="#7d6d5c"/>
-  <rect x="24" y="14" width="14" height="106" rx="3" fill="#8f7f6c"/>
-  <rect x="45" y="46" width="12" height="74" rx="3" fill="#7d6d5c"/>
-  <rect x="31" y="14" width="7" height="106" fill="#2b2b3a" opacity="0.16"/>
-  <rect x="4" y="100" width="53" height="20" fill="#2b2b3a" opacity="0.18"/>
-  <ellipse cx="31" cy="15" rx="7" ry="2.4" fill="#b3a28c"/>
-  <ellipse cx="10.5" cy="35" rx="6.5" ry="2.2" fill="#b3a28c"/>
-  <ellipse cx="51" cy="47" rx="6" ry="2" fill="#b3a28c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 154">
+  <path d="M12 7L57 5 54 154H16Z" fill="#6c5142"/>
+  <path d="M12 7L28 12 32 154H16ZM43 150L48 47 50 126Z" fill="#2b2b3a" opacity="0.3"/>
+  <path d="M35 12L41 9 36 90ZM53 7L57 5 54 123ZM22 31L26 44 25 83Z" fill="#bc9063"/>
+  <ellipse cx="34" cy="6" rx="23" ry="6" fill="#e6c79a"/>
+  <ellipse cx="33" cy="6" rx="16" ry="3" fill="#8a6a4f"/>
+  <path d="M15 116L22 121 29 105 38 116 46 98 55 105 54 154H16Z" fill="#374e4d"/>
+  <path d="M10 24L60 16V24L10 32ZM10 36L60 27V34L10 44Z" fill="#d3ba88"/>
+  <path d="M14 129l6 -7 8 8 -8 4ZM38 117l4 -9 7 7ZM27 145l6 -11 7 12Z" fill="#9da598"/>
 </svg>

@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40">
-  <!-- A far line of pelicans skimming home: silhouette only. -->
-  <g fill="#4a5568" opacity="0.7">
-    <path d="M0 22 Q 8 14, 16 20 Q 24 14, 32 22 Q 24 18, 16 23 Q 8 18, 0 22 Z"/>
-    <path d="M42 26 Q 50 18, 58 24 Q 66 18, 74 26 Q 66 22, 58 27 Q 50 22, 42 26 Z"/>
-    <path d="M84 20 Q 92 12, 100 18 Q 108 12, 116 20 Q 108 16, 100 21 Q 92 16, 84 20 Z"/>
-    <path d="M126 24 Q 134 16, 142 22 Q 150 16, 158 24 Q 150 20, 142 25 Q 134 20, 126 24 Z"/>
-    <path d="M168 18 Q 176 10, 184 16 Q 192 10, 200 18 Q 192 14, 184 19 Q 176 14, 168 18 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 195 45">
+  <g transform="translate(0 21) scale(1)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
+  </g>
+  <g transform="translate(32 11) scale(0.75)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
+  </g>
+  <g transform="translate(64 0) scale(1)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
+  </g>
+  <g transform="translate(96 14) scale(0.75)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
+  </g>
+  <g transform="translate(128 20) scale(1)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
+  </g>
+  <g transform="translate(160 33) scale(0.75)">
+  <path d="M0 1Q12 -1 18 7Q27 -1 41 4Q28 4 21 10L26 12 17 12Q12 5 0 1" fill="#465d64"/>
   </g>
 </svg>

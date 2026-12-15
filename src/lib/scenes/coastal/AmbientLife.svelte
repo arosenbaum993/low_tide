@@ -35,13 +35,13 @@
     { x: 24, base: 35, size: 6, art: "oyster-bed" },
     { x: 44, base: 35.5, size: 4.5, art: "spartina" },
     { x: 60, base: 35, size: 3, art: "shells" },
-    { x: 70, base: 36, size: 5.5, art: "spartina" },
+    { x: 81, base: 34, size: 5.5, art: "spartina" },
     { x: 86, base: 35, size: 7, art: "oyster-bed" },
     // Middle of the flat.
-    { x: 12, base: 22, size: 9, art: "oyster-bed" },
-    { x: 33, base: 24, size: 7.5, art: "spartina" },
+    { x: 10, base: 18, size: 9, art: "oyster-bed" },
+    { x: 28, base: 28, size: 7.5, art: "spartina" },
     { x: 50, base: 19, size: 4.5, art: "shells" },
-    { x: 66, base: 21, size: 8, art: "spartina" },
+    { x: 67, base: 19, size: 8, art: "spartina" },
     { x: 78, base: 24, size: 10, art: "oyster-bed" },
     // Front row, right at the bottom edge.
     { x: -3, base: 0, size: 15, art: "spartina" },
@@ -49,7 +49,7 @@
     { x: 30, base: 0, size: 14, art: "oyster-bed" },
     { x: 56, base: 1, size: 11, art: "spartina" },
     { x: 74, base: 2, size: 5, art: "shells" },
-    { x: 92, base: 0, size: 16, art: "spartina" },
+    { x: 90, base: 0, size: 16, art: "spartina" },
   ]
     .map((piece) => ({
       ...piece,

@@ -1,9 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 46">
-  <!-- A clump of oysters exposed by the tide, rough grey shells piled on
-       one another. -->
-  <ellipse cx="80" cy="42" rx="78" ry="5" fill="#2b2b3a" opacity="0.14"/>
-  <path d="M8 44 C 10 34, 22 28, 34 32 C 40 22, 56 20, 64 28 C 72 16, 92 16, 98 26 C 108 20, 126 22, 132 32 C 144 30, 154 36, 154 44 Z" fill="#8f8a7e"/>
-  <path d="M20 40 C 22 33, 30 30, 38 34 L 44 40 Z M56 36 C 58 26, 70 24, 76 30 L 80 38 Z M98 34 C 102 26, 114 26, 118 32 L 120 40 Z M126 42 C 128 36, 138 34, 144 40 Z" fill="#c3c0b2"/>
-  <path d="M30 30 C 34 22, 46 22, 48 30 L 40 34 Z M84 24 C 88 16, 98 18, 98 26 L 90 28 Z M110 30 C 114 24, 124 26, 124 32 Z" fill="#e3ddca"/>
-  <path d="M8 44 C 40 38, 120 38, 154 44 Z" fill="#2b2b3a" opacity="0.18"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -4 247 65">
+  <ellipse cx="110" cy="53" rx="110" ry="7" fill="#2b2b3a" opacity="0.24"/>
+  <g transform="translate(107 41) rotate(-49) scale(0.6699999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(78 47) rotate(59) scale(0.8599999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(144 45) rotate(52) scale(0.6499999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(16 55) rotate(29) scale(1)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(123 43) rotate(6) scale(0.8699999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(202 51) rotate(-1) scale(0.6699999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(195 55) rotate(-12) scale(0.76)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(137 43) rotate(-17) scale(0.74)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(131 42) rotate(26) scale(1)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(102 41) rotate(-22) scale(1.01)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(23 52) rotate(29) scale(0.73)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(176 50) rotate(-42) scale(0.59)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(81 46) rotate(53) scale(1.06)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(156 44) rotate(-27) scale(0.6299999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(49 51) rotate(-35) scale(0.9199999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(202 57) rotate(42) scale(0.6599999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(174 51) rotate(17) scale(0.9299999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(71 46) rotate(-27) scale(0.6499999999999999)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#5f6b7d"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#b2a59a"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
+  <g transform="translate(37 50) rotate(55) scale(0.98)">
+  <path d="M0 0C-5 -7 -23 -24 -10 -32Q5 -41 13 -30C18 -18 10 -5 0 0" fill="#68605c"/>
+  <path d="M0 -3Q-23 -31 1 -33Q19 -29 0 -3" fill="#f4f1de"/>
+  <path d="M0 -8Q-15 -29 3 -29Q13 -23 0 -8" fill="#847871"/>
+  </g>
 </svg>

@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 25 210 27">
-  <!-- A manatee coming up to breathe, drawn from the waterline up: the broad
-       back, then the round head and whiskery snout. -->
-  <path d="M2 52 C 14 38, 44 30, 80 30 C 110 30, 136 32, 156 36 C 166 30, 180 26, 192 28 C 202 30, 208 38, 208 46 L 206 52 Z" fill="#9a9a90"/>
-  <path d="M2 52 C 14 38, 44 30, 80 30 C 110 30, 136 32, 156 36 C 130 36, 104 36, 80 38 C 50 40, 24 46, 12 52 Z" fill="#2b2b3a" opacity="0.18"/>
-  <path d="M40 38 C 70 33, 110 33, 140 36 C 110 36, 70 37, 46 41 Z" fill="#ffffff" opacity="0.2"/>
-  <ellipse cx="96" cy="36" rx="10" ry="2.4" fill="#3fae6d" opacity="0.35"/>
-  <!-- Snout, with its bristles. -->
-  <path d="M188 30 C 198 30, 208 36, 208 46 L 206 52 L 182 52 C 180 44, 182 34, 188 30 Z" fill="#b5b3a6"/>
-  <circle cx="198" cy="40" r="1.1" fill="#5f6b7d"/>
-  <circle cx="202" cy="44" r="1.1" fill="#5f6b7d"/>
-  <circle cx="196" cy="46" r="1.1" fill="#5f6b7d"/>
-  <circle cx="203" cy="38" r="1.1" fill="#5f6b7d"/>
-  <path d="M196 32 C 200 32, 204 34, 205 37 C 202 35, 199 34, 196 34 Z" fill="#2b2b3a" opacity="0.35"/>
-  <circle cx="174" cy="36" r="3" fill="#2b2b3a"/>
-  <circle cx="173.2" cy="35.2" r="0.9" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 277 79">
+  <path d="M0 79C47 21 109 34 139 38C169 37 171 0 212 0Q245 0 251 34L255 79Z" fill="#849897"/>
+  <path d="M0 79Q67 44 124 56Q158 63 183 26Q160 69 184 79Z" fill="#2b2b3a" opacity="0.2"/>
+  <path d="M31 59Q65 26 137 41Q76 40 31 59M174 25Q199 -7 232 11Q200 5 174 25" fill="#c3ccd6" opacity="0.7"/>
+  <ellipse cx="182" cy="48" rx="4" ry="6" fill="#5f6b7d"/>
+  <g transform="translate(58 -3) skewX(-6) scale(.8 1.04)">
+  <path d="M208 61C211 29 226 21 249 21Q278 23 275 54Q275 69 262 74L255 79H219Q203 79 208 61" fill="#bac3b7"/>
+  <path d="M208 61Q213 77 242 66Q264 80 275 54Q275 69 262 74L255 79H219Q203 79 208 61" fill="#2b2b3a" opacity="0.2"/>
+  <path d="M245 34Q241 24 253 29Q257 31 253 36ZM264 35Q262 26 271 31Q274 36 264 35" fill="#2b2b3a"/>
+  <path d="M215 57Q242 66 273 56Q252 71 215 57" fill="#5f6b7d"/>
+  <circle cx="221" cy="51" r="1.5" fill="#5f6b7d"/>
+  <circle cx="229" cy="47" r="1.5" fill="#5f6b7d"/>
+  <circle cx="237" cy="43" r="1.5" fill="#5f6b7d"/>
+  <circle cx="250" cy="47" r="1.5" fill="#5f6b7d"/>
+  <circle cx="258" cy="43" r="1.5" fill="#5f6b7d"/>
+  <circle cx="266" cy="51" r="1.5" fill="#5f6b7d"/>
+  </g>
+  <circle cx="201" cy="34" r="6" fill="#2b2b3a"/>
+  <circle cx="199.08" cy="31.84" r="1.5" fill="#ffffff"/>
 </svg>
