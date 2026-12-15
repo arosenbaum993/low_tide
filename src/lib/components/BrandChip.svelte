@@ -47,7 +47,7 @@
     title={t("brand.title")}
     onclick={() => (pinned = !pinned)}
   >
-    <img src={asset("/edtechathon-logo.svg")} alt="" class="size-7" />
+    <img src={asset("/low-tide-logo.svg")} alt="" class="size-7" />
   </button>
 
   <!-- Always in the document, so the button keeps something to point its
@@ -63,9 +63,7 @@
       class="flex w-max flex-col items-start gap-1 rounded-2xl bg-white/95 px-4 py-2.5 shadow-lg"
     >
       <a
-        href="https://teacher.dev"
-        target="_blank"
-        rel="noopener noreferrer"
+        href={resolve("/about")}
         class="text-sm font-semibold text-slate-900 hover:underline"
         >{t("common.builtBy")}</a
       >

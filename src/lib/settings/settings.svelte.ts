@@ -79,7 +79,9 @@ const DEFAULTS: StoredSettings = {
   volumeGoal: VOLUME_GOAL_PRESETS.independent.goal,
   arrivalRatePreset: "normal",
   arrivalMinutes: ARRIVAL_RATE_PRESETS.normal.minutes,
-  loudResponse: "flee",
+  // Low Tide pauses by default: for high school, animals bolting when the
+  // room is loud is too easy to turn into the game (ADR 0001, ADR 0003).
+  loudResponse: "pause",
   showMeter: false,
   showCounter: false,
   counterMode: "arrived",

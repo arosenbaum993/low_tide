@@ -19,17 +19,12 @@
     <p>{t("privacy.local")}</p>
     <p>
       {t("privacy.analytics.beforeLink")}<a
-        href="https://www.cloudflare.com/privacypolicy/"
+        href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement"
         target="_blank"
         rel="noopener noreferrer"
         class={link}>{t("privacy.analytics.link")}</a
       >{t("privacy.analytics.afterLink")}
     </p>
-    <p>
-      {t("privacy.contact")}<a
-        href="mailto:support@teacher.dev?subject=Shy%20Safari%20privacy"
-        class={link}>support@teacher.dev</a
-      >.
-    </p>
+    <p>{t("privacy.contact")}</p>
   </section>
 </DocPage>

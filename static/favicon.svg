@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <circle cx="16" cy="16" r="16" fill="#ffd166"/>
-  <path d="M11 8 C 6.5 5.5 2.5 8.5 2.5 14.5 C 2.5 20.5 7 23.5 11.5 20.5 Z" fill="#7f8ca3"/>
-  <path d="M10.5 10 C 7.5 8.5 5 10.5 5 14.5 C 5 18.5 8 20.5 10.5 18.5 Z" fill="#ff7a8a" opacity="0.55"/>
-  <path d="M21 8 C 25.5 5.5 29.5 8.5 29.5 14.5 C 29.5 20.5 25 23.5 20.5 20.5 Z" fill="#7f8ca3"/>
-  <path d="M21.5 10 C 24.5 8.5 27 10.5 27 14.5 C 27 18.5 24 20.5 21.5 18.5 Z" fill="#ff7a8a" opacity="0.55"/>
-  <path d="M16 5 C 21.5 5 24.5 9 24.5 14 C 24.5 19.5 21 23 16 23 C 11 23 7.5 19.5 7.5 14 C 7.5 9 10.5 5 16 5 Z" fill="#8e9bb0"/>
-  <circle cx="12.5" cy="13.5" r="2" fill="#2b2b3a"/>
-  <circle cx="11.9" cy="12.9" r="0.7" fill="#ffffff"/>
-  <circle cx="19.5" cy="13.5" r="2" fill="#2b2b3a"/>
-  <circle cx="18.9" cy="12.9" r="0.7" fill="#ffffff"/>
-  <path d="M14 16.5 C 14 15 18 15 18 16.5 L 18 23 C 18 24.5 19.5 24.8 20.3 23.8 C 21 22.9 22.6 23.4 22.3 24.8 C 21.8 27.5 18.5 29 16.2 27.8 C 14.6 27 14 25.5 14 23.5 Z" fill="#68748a"/>
-  <ellipse cx="10.5" cy="17.5" rx="1.6" ry="1" fill="#ff7a8a" opacity="0.75"/>
-  <ellipse cx="21.5" cy="17.5" rx="1.6" ry="1" fill="#ff7a8a" opacity="0.75"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs><clipPath id="brand-logo-tile"><rect width="48" height="48" rx="11"/></clipPath></defs>
+  <g clip-path="url(#brand-logo-tile)">
+    <rect width="48" height="48" fill="#9fc0d6"/>
+    <rect y="14" width="48" height="10" fill="#f3dcb4"/>
+    <circle cx="34" cy="22" r="5" fill="#fff1cf"/>
+    <path d="M0 22 C 8 19, 16 19, 22 21 C 30 19, 40 20, 48 21 L 48 25 L 0 25 Z" fill="#5f7d68"/>
+    <path d="M9 25 L 10 13 L 13 13 L 14 25 Z" fill="#f4f1de"/>
+    <path d="M9.3 21 L 13.7 21 L 13.5 18 L 9.5 18 Z" fill="#c8463f"/>
+    <rect x="9.5" y="11" width="4" height="2" fill="#c8463f"/>
+    <rect y="25" width="48" height="8" fill="#5d8ea6"/>
+    <rect y="33" width="48" height="15" fill="#a88c66"/>
+    <path d="M4 48 Q 2 40, 1 34 Q 5 40, 8 48 Z M40 48 Q 42 40, 46 35 Q 44 41, 44 48 Z" fill="#98a556"/>
+  </g>
 </svg>

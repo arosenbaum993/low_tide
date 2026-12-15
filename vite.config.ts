@@ -23,6 +23,10 @@ export default defineConfig({
       // device and there is no server to talk to.
       adapter: adapter({ fallback: "404.html" }),
 
+      // GitHub Pages serves the site under /low_tide; the deploy workflow
+      // sets BASE_PATH, and local dev runs at the root.
+      paths: { base: (process.env.BASE_PATH ?? "") as "" | `/${string}` },
+
       prerender: {
         // #how-it-works opens the info drawer rather than naming an element,
         // so nothing on the page carries that id on purpose.

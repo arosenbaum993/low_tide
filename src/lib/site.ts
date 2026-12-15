@@ -1,11 +1,11 @@
 /**
- * Where Shy Safari lives on the web, for the few places that need absolute
+ * Where Low Tide lives on the web, for the few places that need absolute
  * addresses: canonical links, social previews, structured data and the
  * sitemap. The bare domain and the vercel.app one both redirect or duplicate
  * this, so search engines are pointed here and nowhere else.
  */
 
-export const SITE_URL = "https://www.shysafari.com";
+export const SITE_URL = "https://arosenbaum993.github.io/low_tide";
 
 /** Every page a search engine should know about, in sitemap order. */
 export const PAGES = ["/", "/about", "/privacy"] as const;
@@ -19,5 +19,7 @@ export type PagePath = (typeof PAGES)[number];
 export const PREVIEW_IMAGE = `${SITE_URL}/og-image.png`;
 
 export function absoluteUrl(path: PagePath): string {
-  return new URL(path, SITE_URL).href;
+  // SITE_URL has a path of its own on GitHub Pages, so join rather than
+  // resolve, which would drop it.
+  return path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
 }

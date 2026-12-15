@@ -16,17 +16,17 @@ const en = {
   locale: "en",
   ui: {
     "language.change": "Change language",
-    "app.pageTitle": "Shy Safari — free classroom noise level monitor",
+    "app.pageTitle": "Low Tide — free classroom noise level monitor",
     "app.description":
       "A free classroom noise monitor for the projector. Shy savanna and coral reef animals come out the longer the room stays quiet. No sign-up, nothing recorded.",
-    "brand.title": "Built by teacher.dev",
-    "common.builtBy": "Built by teacher.dev",
+    "brand.title": "Low Tide for McIntosh County Schools",
+    "common.builtBy": "McIntosh County Schools",
     "common.about": "about",
     "common.privacy": "privacy",
     "common.howItWorks": "how it works",
     "preview.alt":
-      "A calm savanna with an elephant, zebras, a lion, a giraffe and a meerkat, beside the words Shy Safari, a free classroom noise monitor",
-    "common.back": "← Back to Shy Safari",
+      "A calm savanna with an elephant, zebras, a lion, a giraffe and a meerkat, beside the words Low Tide, a free classroom noise monitor",
+    "common.back": "← Back to Low Tide",
     "common.close": "Close",
     "common.cancel": "Cancel",
     "common.done": "Done",
@@ -36,10 +36,10 @@ const en = {
     "float.openHint":
       "Float the scene in a small window over your slides or other tabs",
     "float.failed": "The floating window could not be opened.",
-    "floating.title": "Shy Safari is floating",
+    "floating.title": "Low Tide is floating",
     "floating.instructions":
       "The scene is in its own window over your other tabs, and keeps listening to the room. Keep this tab open: the window's back-to-tab button brings it back here.",
-    "floating.return": "Bring Shy Safari back here",
+    "floating.return": "Bring Low Tide back here",
     "start.shy": "Shh… these animals are shy!",
     "start.explain":
       "If it gets too loud, they stay hidden. When the room is calm again, they'll start coming out.",
@@ -282,52 +282,54 @@ const en = {
     "blocked.unsupported":
       "This browser cannot use a microphone. Chrome, Edge and Safari all work.",
     "blocked.tryAgain": "Try again",
-    "about.pageTitle": "About — Shy Safari",
+    "about.pageTitle": "About — Low Tide",
     "about.meta":
-      "Shy Safari is a free classroom noise tool made at the EdTech-a-thon and run by teacher.dev. No ads, no accounts.",
+      "Low Tide is McIntosh County Schools' classroom noise monitor for high school, based on Shy Safari by teacher.dev.",
     "about.title": "About",
     "about.lede":
-      "Put it on the projector. The quieter the room, the more animals come out.",
+      "Put it on the projector. The quieter the room, the more of the marsh comes to life.",
     "about.originTitle": "Where it came from",
     "about.origin.beforeEvent":
-      "Shy Safari started as a three-day project at the ",
+      "Low Tide is McIntosh County Schools' version of Shy Safari, a free tool that started as a three-day project at the ",
     "about.origin.afterEvent":
-      ", an event where people get together to build free tools for classrooms. It's now run by ",
-    "about.origin.afterTeacher": ", where you can find our other tools.",
+      ", an event where people build free tools for classrooms, and is run by ",
+    "about.origin.afterTeacher":
+      ". Low Tide adds a scene from our own coast, volume goals for high school work, and its own look. It is not affiliated with or endorsed by teacher.dev.",
     "about.photoAlt": "Participants of the 2026 EdTech-a-thon",
     "about.purposeTitle": "What it does",
     "about.purpose":
-      "Put the savanna, the coral reef, deep space, the age of dinosaurs, the forest, the jungle or the Arctic up on the board and press Start. While the class stays under the volume goal, animals come out one at a time. If it gets too loud, they run away. You can change that in Settings so the scene just pauses until it's quiet again. Most animals are common, a few are rare, and the class can look back at every one they've spotted.",
+      "Put coastal McIntosh, or one of the other scenes, up on the board and press Start. While the class stays under the volume goal, animals come out one at a time. If it gets too loud, the scene fogs over and nothing new arrives until it's quiet again. You can change that in Settings so animals run away instead. Most animals are common, a few are rare, and the class can look back at every one they've spotted.",
     "about.promiseTitle": "No catch",
     "about.promise":
       "It's free. There's no paid version and no ads, and we don't collect personal information about you or your students.",
     "about.feedbackTitle": "Get in touch",
     "about.feedback":
-      "If something isn't working, or you have an idea for Shy Safari or for another tool you'd use in class, send us an email.",
+      "If something isn't working, or you have an idea for Low Tide, talk to the McIntosh County Schools instructional coaching team.",
     "about.email": "Email support@teacher.dev",
-    "privacy.pageTitle": "Privacy — Shy Safari",
-    "privacy.meta": "What Shy Safari collects, what it doesn't, and why.",
+    "privacy.pageTitle": "Privacy — Low Tide",
+    "privacy.meta": "What Low Tide collects, what it doesn't, and why.",
     "privacy.title": "Privacy",
     "privacy.lede": "What we collect, what we don't, and why.",
     "privacy.microphone":
-      "Shy Safari listens through your microphone only to measure how loud the room is. The sound is turned into a single volume level on this computer, moment by moment; it is never recorded, never saved, and never sent anywhere.",
+      "Low Tide listens through your microphone only to measure how loud the room is. The sound is turned into a single volume level on this computer, moment by moment; it is never recorded, never saved, and never sent anywhere.",
     "privacy.local":
       "There are no accounts, and we do not collect personal information from teachers or students. Your settings, your calibration and the animals each of your classes has spotted are kept in this browser's local storage on this computer only, and clearing your browser data removes them.",
     "privacy.analytics.beforeLink":
-      "We use Cloudflare Web Analytics to anonymously count visits, which helps us understand how Shy Safari is being used in classrooms. Cloudflare Web Analytics is cookieless, does not fingerprint visitors, and does not track users across other sites; see Cloudflare's ",
-    "privacy.analytics.link": "privacy policy",
+      "Low Tide uses no analytics, cookies or tracking of any kind. It is hosted on GitHub Pages; see GitHub's ",
+    "privacy.analytics.link": "privacy statement",
     "privacy.analytics.afterLink":
-      " for details. We do not share, sell, or otherwise transfer any visitor data to third parties.",
-    "privacy.contact": "Questions or concerns? Email ",
-    "guide.title": "How Shy Safari works",
+      " for the basic server logs any website host keeps.",
+    "privacy.contact":
+      "Questions or concerns? Contact McIntosh County Schools.",
+    "guide.title": "How Low Tide works",
     "guide.lede":
       "A free classroom noise level monitor that rewards quiet instead of punishing noise.",
     "guide.whatTitle": "What it is",
     "guide.what":
-      "Shy Safari is a classroom noise monitor that runs in a web browser. Put it on the projector or interactive whiteboard and it shows a calm savanna, coral reef, night sky in deep space, Cretaceous floodplain, woodland clearing, rainforest jungle or Arctic sea ice. It listens to how loud the room is through the computer's microphone, and while the class stays under the volume goal, shy animals come out one at a time. It is the opposite of a bouncing noise meter: there is no score, no needle and no red warning light, so nothing makes being loud more interesting than being quiet.",
+      "Low Tide is a classroom noise monitor that runs in a web browser. Put it on the projector or interactive whiteboard and it shows a calm savanna, coral reef, night sky in deep space, Cretaceous floodplain, woodland clearing, rainforest jungle or Arctic sea ice. It listens to how loud the room is through the computer's microphone, and while the class stays under the volume goal, shy animals come out one at a time. It is the opposite of a bouncing noise meter: there is no score, no needle and no red warning light, so nothing makes being loud more interesting than being quiet.",
     "guide.useTitle": "Using it in class",
     "guide.use.open":
-      "Open shysafari.com on the computer connected to your projector, pick the savanna, the coral reef, deep space, the prehistoric scene, the forest, the jungle or the Arctic, and press Start. The browser asks to use the microphone.",
+      "Open Low Tide on the computer connected to your projector, pick coastal McIntosh, the savanna, the coral reef, deep space, the prehistoric scene, the forest, the jungle or the Arctic, and press Start. The browser asks to use the microphone.",
     "guide.use.goal":
       "Set the volume goal for the activity: Independent work (whispers only), Partner work (low voices) or Group work (table voices), or drag the line on the meter to anywhere in between.",
     "guide.use.rate":
@@ -339,21 +341,21 @@ const en = {
       "Calibration is optional. Five seconds of silence and five seconds of normal talking teach the app what your room and your microphone sound like.",
     "guide.tooLoudTitle": "What happens when it gets too loud",
     "guide.tooLoud":
-      "The scene clouds over, with a dusty haze on the savanna, murky water on the reef, interference in deep space, mist off the river in the prehistoric scene, fog between the trees in the forest, a tropical downpour in the jungle and a whiteout of blowing snow in the Arctic, and no new animals come out. What happens next is your choice:",
+      "The scene clouds over, with sea fog rolling in on the coast, a dusty haze on the savanna, murky water on the reef, interference in deep space, mist off the river in the prehistoric scene, fog between the trees in the forest, a tropical downpour in the jungle and a whiteout of blowing snow in the Arctic, and no new animals come out. What happens next is your choice:",
     "guide.tooLoud.flee":
-      "Animals run away (the default). The scene freezes and, while the room stays too loud, one animal and then a few more every five seconds run off the edge of the screen. In deep space, they fade out into static instead.",
+      "Animals run away. The scene freezes and, while the room stays too loud, one animal and then a few more every five seconds run off the edge of the screen. In deep space, they fade out into static instead.",
     "guide.tooLoud.pause":
-      "Pause the scene. The animals hold still, nothing is taken away, and progress toward the next animal waits until the room is calm again.",
+      "Pause the scene (the default). The animals hold still, nothing is taken away, and progress toward the next animal waits until the room is calm again.",
     "guide.animalsTitle": "The animals",
     "guide.animals":
-      "The savanna has 17 animals, from meerkats and zebras to giraffes, hippos and rhinos, with lions, leopards and elephants as the rare ones. The coral reef has 18, from clownfish and seahorses to sea turtles and octopuses, with hammerhead sharks, manta rays and whale sharks as the rare ones. Deep space has 17 sightings for older students, from satellites, asteroids and astronauts to the space station, comets and Saturn-like planets, with a spiral galaxy, a black hole, a pulsar and a ring nebula as the rare ones. The prehistoric scene has 17 animals from the very end of the age of dinosaurs, drawn with up-to-date science, from small mammals, lizards and feathered raptors to Triceratops and Ankylosaurus, with Tyrannosaurus, Quetzalcoatlus and the giant Alamosaurus as the rare ones. The forest has 17 woodland animals, from chipmunks, robins and hedgehogs to raccoons, foxes and deer, with a gray wolf, a black bear and a moose as the rare ones. The jungle has 17 rainforest animals, from poison dart frogs, toucans and capuchin monkeys to sloths, macaws and orangutans, with jaguars, gorillas and tigers as the rare ones. The Arctic has 17 animals, from lemmings, puffins and arctic foxes to caribou, walruses and belugas, with polar bears, narwhals and bowhead whales as the rare ones. Common animals turn up often and rare ones are a real event that many sessions will not see at all. Each scene keeps its own animals, and the collection remembers every animal the class has spotted.",
+      "Coastal McIntosh has 17, from fiddler crabs, sandpipers and pelicans to herons, dolphins and a Darien shrimp boat, with a loggerhead sea turtle, a manatee and a right whale as the rare ones. The savanna has 17 animals, from meerkats and zebras to giraffes, hippos and rhinos, with lions, leopards and elephants as the rare ones. The coral reef has 18, from clownfish and seahorses to sea turtles and octopuses, with hammerhead sharks, manta rays and whale sharks as the rare ones. Deep space has 17 sightings for older students, from satellites, asteroids and astronauts to the space station, comets and Saturn-like planets, with a spiral galaxy, a black hole, a pulsar and a ring nebula as the rare ones. The prehistoric scene has 17 animals from the very end of the age of dinosaurs, drawn with up-to-date science, from small mammals, lizards and feathered raptors to Triceratops and Ankylosaurus, with Tyrannosaurus, Quetzalcoatlus and the giant Alamosaurus as the rare ones. The forest has 17 woodland animals, from chipmunks, robins and hedgehogs to raccoons, foxes and deer, with a gray wolf, a black bear and a moose as the rare ones. The jungle has 17 rainforest animals, from poison dart frogs, toucans and capuchin monkeys to sloths, macaws and orangutans, with jaguars, gorillas and tigers as the rare ones. The Arctic has 17 animals, from lemmings, puffins and arctic foxes to caribou, walruses and belugas, with polar bears, narwhals and bowhead whales as the rare ones. Common animals turn up often and rare ones are a real event that many sessions will not see at all. Each scene keeps its own animals, and the collection remembers every animal the class has spotted.",
     "guide.forTitle": "Who it is for",
     "guide.for":
       "Teachers of any grade who want a calm, visual cue for voice levels during independent work, reading time, tests, centers or group work. The whole class shares one screen, and students need nothing at all.",
     "guide.faqTitle": "Questions teachers ask",
-    "guide.faq.free.q": "Is Shy Safari free?",
+    "guide.faq.free.q": "Is Low Tide free?",
     "guide.faq.free.a":
-      "Yes. There are no paywalls, no ads and no premium version. It came out of the EdTech-a-thon, a community of builders making free tools for classrooms, and is maintained by teacher.dev.",
+      "Yes. There are no paywalls, no ads and no premium version. It is McIntosh County Schools' version of Shy Safari, which came out of the EdTech-a-thon and is maintained by teacher.dev.",
     "guide.faq.record.q": "Does it record the classroom?",
     "guide.faq.record.a":
       "No. The microphone is used only to measure how loud the room is, as a single number, moment by moment, on your computer. Nothing is recorded, saved or sent anywhere.",
@@ -368,7 +370,7 @@ const en = {
       "English, Spanish and French. It follows the browser's language, and you can change it from the menu at the top of the screen.",
     "guide.faq.meter.q": "How is it different from a noise meter?",
     "guide.faq.meter.a":
-      "A noise meter shows the class how loud they are, which can turn getting louder into a game. Shy Safari shows only a peaceful scene that slowly fills with animals, so the reward for quiet work is what the class sees, and there is no score to beat.",
+      "A noise meter shows the class how loud they are, which can turn getting louder into a game. Low Tide shows only a peaceful scene that slowly fills with animals, so the reward for quiet work is what the class sees, and there is no score to beat.",
   },
   creatures: {
     // The coastal McIntosh animals.
@@ -792,17 +794,17 @@ const es = {
   locale: "es",
   ui: {
     "language.change": "Cambiar idioma",
-    "app.pageTitle": "Shy Safari — medidor de ruido gratuito para el aula",
+    "app.pageTitle": "Low Tide — medidor de ruido gratuito para el aula",
     "app.description":
       "Un medidor de ruido gratuito para el proyector del aula. Animales tímidos de la sabana y del arrecife aparecen mientras la clase está en silencio. Sin registro, sin grabaciones.",
-    "brand.title": "Creado por teacher.dev",
-    "common.builtBy": "Creado por teacher.dev",
+    "brand.title": "Low Tide para McIntosh County Schools",
+    "common.builtBy": "McIntosh County Schools",
     "common.about": "acerca de",
     "common.privacy": "privacidad",
     "common.howItWorks": "cómo funciona",
     "preview.alt":
-      "Una sabana tranquila con un elefante, cebras, un león, una jirafa y un suricata, junto a las palabras Shy Safari, un medidor de ruido gratuito para el aula",
-    "common.back": "← Volver a Shy Safari",
+      "Una sabana tranquila con un elefante, cebras, un león, una jirafa y un suricata, junto a las palabras Low Tide, un medidor de ruido gratuito para el aula",
+    "common.back": "← Volver a Low Tide",
     "common.close": "Cerrar",
     "common.cancel": "Cancelar",
     "common.done": "Listo",
@@ -812,10 +814,10 @@ const es = {
     "float.openHint":
       "Mostrar la escena en una ventana pequeña sobre tus diapositivas u otras pestañas",
     "float.failed": "No se pudo abrir la ventana flotante.",
-    "floating.title": "Shy Safari está flotando",
+    "floating.title": "Low Tide está flotando",
     "floating.instructions":
       "La escena está en su propia ventana sobre tus otras pestañas y sigue escuchando el aula. Deja esta pestaña abierta: el botón de la ventana para volver a la pestaña la trae de vuelta aquí.",
-    "floating.return": "Traer Shy Safari de vuelta aquí",
+    "floating.return": "Traer Low Tide de vuelta aquí",
     "start.shy": "Shh… ¡estos animales son tímidos!",
     "start.explain":
       "Si hay demasiado ruido, se quedan escondidos. Cuando el aula vuelva a estar tranquila, empezarán a salir.",
@@ -1061,53 +1063,54 @@ const es = {
     "blocked.unsupported":
       "Este navegador no puede usar un micrófono. Chrome, Edge y Safari funcionan.",
     "blocked.tryAgain": "Volver a intentarlo",
-    "about.pageTitle": "Acerca de — Shy Safari",
+    "about.pageTitle": "Acerca de — Low Tide",
     "about.meta":
-      "Shy Safari es una herramienta gratuita para el ruido en el aula, creada en el EdTech-a-thon y gestionada por teacher.dev. Sin anuncios ni cuentas.",
+      "Low Tide es el medidor de ruido para secundaria de McIntosh County Schools, basado en Shy Safari de teacher.dev.",
     "about.title": "Acerca de",
     "about.lede":
-      "Ponlo en el proyector. Cuanto más silencio haya, más animales salen.",
+      "Ponlo en el proyector. Cuanto más silencio, más vida en la marisma.",
     "about.originTitle": "De dónde viene",
     "about.origin.beforeEvent":
-      "Shy Safari empezó como un proyecto de tres días en el ",
+      "Low Tide es la versión de McIntosh County Schools de Shy Safari, una herramienta gratuita que nació como un proyecto de tres días en el ",
     "about.origin.afterEvent":
-      ", un evento donde la gente se reúne para crear herramientas gratuitas para las aulas. Ahora lo gestiona ",
+      ", un evento donde se crean herramientas gratuitas para el aula, y que hoy mantiene ",
     "about.origin.afterTeacher":
-      ", donde también puedes encontrar nuestras otras herramientas.",
+      ". Low Tide añade una escena de nuestra propia costa, metas de volumen para secundaria y su propio estilo. No está afiliado a teacher.dev ni cuenta con su respaldo.",
     "about.photoAlt": "Participantes del EdTech-a-thon 2026",
     "about.purposeTitle": "Qué hace",
     "about.purpose":
-      "Proyecta la sabana, el arrecife de coral, el espacio profundo, la era de los dinosaurios, el bosque, la selva o el Ártico y pulsa Empezar. Mientras la clase no pase del límite de volumen, los animales van saliendo de uno en uno. Si hay demasiado ruido, huyen. Puedes cambiarlo en Ajustes para que la escena solo se pause hasta que vuelva el silencio. La mayoría de los animales son comunes, unos pocos son raros, y la clase puede volver a ver todos los que ha encontrado.",
+      "Pon la costa de McIntosh, u otra escena, en la pizarra y pulsa Empezar. Mientras la clase se mantiene bajo la meta de volumen, los animales salen uno a uno. Si hay demasiado ruido, la niebla cubre la escena y no llega nada nuevo hasta que vuelva el silencio. En Ajustes puedes hacer que los animales huyan. La mayoría son comunes, unos pocos son raros, y la clase puede ver todos los que ha descubierto.",
     "about.promiseTitle": "Sin trampa",
     "about.promise":
       "Es gratis. No hay versión de pago ni anuncios, y no recopilamos datos personales tuyos ni de tus alumnos.",
     "about.feedbackTitle": "Escríbenos",
     "about.feedback":
-      "Si algo no funciona, o tienes una idea para Shy Safari o para otra herramienta que usarías en clase, mándanos un correo.",
+      "Si algo no funciona o tienes una idea para Low Tide, habla con el equipo de coaching instruccional de McIntosh County Schools.",
     "about.email": "Escribir a support@teacher.dev",
-    "privacy.pageTitle": "Privacidad — Shy Safari",
-    "privacy.meta": "Qué recopila Shy Safari, qué no y por qué.",
+    "privacy.pageTitle": "Privacidad — Low Tide",
+    "privacy.meta": "Qué recopila Low Tide, qué no y por qué.",
     "privacy.title": "Privacidad",
     "privacy.lede": "Qué recopilamos, qué no y por qué.",
     "privacy.microphone":
-      "Shy Safari escucha por el micrófono solo para medir cuánto ruido hay en el aula. El sonido se convierte en un único nivel de volumen en esta computadora, momento a momento; nunca se graba, nunca se guarda y nunca se envía a ningún sitio.",
+      "Low Tide escucha por el micrófono solo para medir cuánto ruido hay en el aula. El sonido se convierte en un único nivel de volumen en esta computadora, momento a momento; nunca se graba, nunca se guarda y nunca se envía a ningún sitio.",
     "privacy.local":
       "No hay cuentas y no recopilamos información personal de docentes ni estudiantes. Tus ajustes, tu calibración y los animales que ha visto cada una de tus clases se guardan en el almacenamiento local de este navegador, solo en esta computadora; al borrar los datos del navegador se eliminan.",
     "privacy.analytics.beforeLink":
-      "Usamos Cloudflare Web Analytics para contar las visitas de forma anónima, lo que nos ayuda a entender cómo se usa Shy Safari en las aulas. Cloudflare Web Analytics no usa cookies, no crea huellas digitales de los visitantes y no los rastrea en otros sitios; consulta la ",
-    "privacy.analytics.link": "política de privacidad",
+      "Low Tide no usa analíticas, cookies ni seguimiento de ningún tipo. Está alojado en GitHub Pages; consulta la ",
+    "privacy.analytics.link": "declaración de privacidad de GitHub",
     "privacy.analytics.afterLink":
-      " de Cloudflare para más detalles. No compartimos, vendemos ni transferimos de ningún otro modo los datos de los visitantes a terceros.",
-    "privacy.contact": "¿Tienes preguntas o dudas? Escribe a ",
-    "guide.title": "Cómo funciona Shy Safari",
+      " sobre los registros básicos que guarda cualquier servidor web.",
+    "privacy.contact":
+      "¿Preguntas o dudas? Contacta con McIntosh County Schools.",
+    "guide.title": "Cómo funciona Low Tide",
     "guide.lede":
       "Un medidor de ruido gratuito para el aula que premia el silencio en lugar de castigar el ruido.",
     "guide.whatTitle": "Qué es",
     "guide.what":
-      "Shy Safari es un medidor de ruido para el aula que funciona en el navegador. Ponlo en el proyector o en la pizarra digital y muestra una sabana, un arrecife de coral, un cielo del espacio profundo, una llanura del Cretácico, un claro del bosque, una selva tropical o el hielo ártico tranquilos. Escucha lo fuerte que suena la clase a través del micrófono del ordenador y, mientras la clase se mantiene por debajo del límite de volumen, van apareciendo animales tímidos uno a uno. Es lo contrario de un medidor de ruido que salta: no hay puntuación, ni aguja, ni luz roja de aviso, así que hacer ruido nunca resulta más interesante que estar en silencio.",
+      "Low Tide es un medidor de ruido para el aula que funciona en el navegador. Ponlo en el proyector o en la pizarra digital y muestra una sabana, un arrecife de coral, un cielo del espacio profundo, una llanura del Cretácico, un claro del bosque, una selva tropical o el hielo ártico tranquilos. Escucha lo fuerte que suena la clase a través del micrófono del ordenador y, mientras la clase se mantiene por debajo del límite de volumen, van apareciendo animales tímidos uno a uno. Es lo contrario de un medidor de ruido que salta: no hay puntuación, ni aguja, ni luz roja de aviso, así que hacer ruido nunca resulta más interesante que estar en silencio.",
     "guide.useTitle": "Cómo usarlo en clase",
     "guide.use.open":
-      "Abre shysafari.com en el ordenador conectado al proyector, elige la sabana, el arrecife de coral, el espacio profundo, la prehistoria, el bosque, la selva o el Ártico y pulsa Empezar. El navegador pedirá permiso para usar el micrófono.",
+      "Abre Low Tide en el ordenador conectado al proyector, elige la costa de McIntosh, la sabana, el arrecife de coral, el espacio profundo, la prehistoria, el bosque, la selva o el Ártico y pulsa Empezar. El navegador pedirá permiso para usar el micrófono.",
     "guide.use.goal":
       "Elige el límite de volumen para la actividad: Silencio, Individual (solo susurros) o En parejas (voz de conversación), o arrastra la línea del medidor a cualquier punto intermedio.",
     "guide.use.rate":
@@ -1121,9 +1124,9 @@ const es = {
     "guide.tooLoud":
       "La escena se nubla, con una neblina de polvo en la sabana, agua turbia en el arrecife, interferencias en el espacio profundo, niebla del río en la prehistoria, niebla entre los árboles en el bosque, un aguacero tropical en la selva y una ventisca que lo deja todo blanco en el Ártico, y no aparecen animales nuevos. Lo que pasa después lo eliges tú:",
     "guide.tooLoud.flee":
-      "Los animales huyen (la opción por defecto). La escena se congela y, mientras siga habiendo demasiado ruido, un animal y luego unos cuantos más cada cinco segundos salen corriendo de la pantalla. En el espacio profundo, en cambio, se desvanecen entre la estática.",
+      "Los animales huyen. La escena se congela y, mientras siga habiendo demasiado ruido, un animal y luego unos cuantos más cada cinco segundos salen corriendo de la pantalla. En el espacio profundo, en cambio, se desvanecen entre la estática.",
     "guide.tooLoud.pause":
-      "Pausar la escena. Los animales se quedan quietos, no se pierde nada y el progreso hacia el siguiente animal espera a que la clase vuelva a estar en calma.",
+      "Pausar la escena (la opción por defecto). Los animales se quedan quietos, no se pierde nada y el progreso hacia el siguiente animal espera a que la clase vuelva a estar en calma.",
     "guide.animalsTitle": "Los animales",
     "guide.animals":
       "La sabana tiene 17 animales, desde suricatas y cebras hasta jirafas, hipopótamos y rinocerontes, con leones, leopardos y elefantes como los más raros. El arrecife de coral tiene 18, desde peces payaso y caballitos de mar hasta tortugas marinas y pulpos, con tiburones martillo, mantarrayas y tiburones ballena como los más raros. El espacio profundo tiene 17 avistamientos pensados para estudiantes mayores, desde satélites, asteroides y astronautas hasta la estación espacial, cometas y planetas como Saturno, con una galaxia espiral, un agujero negro, un púlsar y una nebulosa anular como los más raros. La prehistoria tiene 17 animales del final de la era de los dinosaurios, dibujados según la ciencia actual, desde pequeños mamíferos, lagartos y raptores con plumas hasta Triceratops y Ankylosaurus, con Tyrannosaurus, Quetzalcoatlus y el gigantesco Alamosaurus como los más raros. El bosque tiene 17 animales, desde ardillas listadas, petirrojos y erizos hasta mapaches, zorros y ciervos, con un lobo gris, un oso negro y un alce como los más raros. La selva tiene 17 animales de la selva tropical, desde ranas venenosas, tucanes y monos capuchinos hasta perezosos, guacamayos y orangutanes, con jaguares, gorilas y tigres como los más raros. El Ártico tiene 17 animales, desde lemmings, frailecillos y zorros árticos hasta caribúes, morsas y belugas, con osos polares, narvales y ballenas de Groenlandia como los más raros. Los animales comunes aparecen a menudo y los raros son todo un acontecimiento que muchas sesiones no llegan a ver. Cada escena guarda sus propios animales, y la colección recuerda todos los que la clase ha visto.",
@@ -1131,9 +1134,9 @@ const es = {
     "guide.for":
       "Para docentes de cualquier etapa que quieren una señal visual y tranquila del nivel de voz durante el trabajo individual, la lectura, los exámenes, los rincones o el trabajo en grupo. Toda la clase comparte una pantalla y el alumnado no necesita nada.",
     "guide.faqTitle": "Preguntas frecuentes",
-    "guide.faq.free.q": "¿Shy Safari es gratis?",
+    "guide.faq.free.q": "¿Low Tide es gratis?",
     "guide.faq.free.a":
-      "Sí. No hay muros de pago, ni anuncios, ni versión premium. Nació en el EdTech-a-thon, una comunidad que crea herramientas gratuitas para las aulas, y lo mantiene teacher.dev.",
+      "Sí. No hay muros de pago, ni anuncios, ni versión premium. Es la versión de McIntosh County Schools de Shy Safari, que nació en el EdTech-a-thon y mantiene teacher.dev.",
     "guide.faq.record.q": "¿Graba lo que pasa en el aula?",
     "guide.faq.record.a":
       "No. El micrófono solo se usa para medir lo fuerte que suena la clase, como un único número, momento a momento, en tu ordenador. No se graba, no se guarda y no se envía nada a ningún sitio.",
@@ -1148,7 +1151,7 @@ const es = {
       "En inglés, español y francés. Sigue el idioma del navegador, y puedes cambiarlo desde el menú de la parte superior de la pantalla.",
     "guide.faq.meter.q": "¿En qué se diferencia de un medidor de ruido?",
     "guide.faq.meter.a":
-      "Un medidor de ruido le muestra a la clase lo fuerte que está hablando, y eso puede convertir el hacer ruido en un juego. Shy Safari solo muestra una escena tranquila que se va llenando de animales, así que lo que la clase ve es la recompensa por trabajar en silencio, y no hay ninguna puntuación que batir.",
+      "Un medidor de ruido le muestra a la clase lo fuerte que está hablando, y eso puede convertir el hacer ruido en un juego. Low Tide solo muestra una escena tranquila que se va llenando de animales, así que lo que la clase ve es la recompensa por trabajar en silencio, y no hay ninguna puntuación que batir.",
   },
   scenes: {
     space: {
@@ -1538,17 +1541,17 @@ const fr = {
   locale: "fr",
   ui: {
     "language.change": "Changer de langue",
-    "app.pageTitle": "Shy Safari — sonomètre gratuit pour la classe",
+    "app.pageTitle": "Low Tide — sonomètre gratuit pour la classe",
     "app.description":
       "Un sonomètre gratuit pour le vidéoprojecteur de la classe. Des animaux timides de la savane et du récif sortent tant que la classe reste calme. Sans inscription, sans enregistrement.",
-    "brand.title": "Créé par teacher.dev",
-    "common.builtBy": "Créé par teacher.dev",
+    "brand.title": "Low Tide pour McIntosh County Schools",
+    "common.builtBy": "McIntosh County Schools",
     "common.about": "à propos",
     "common.privacy": "confidentialité",
     "common.howItWorks": "comment ça marche",
     "preview.alt":
-      "Une savane paisible avec un éléphant, des zèbres, un lion, une girafe et un suricate, à côté des mots Shy Safari, un sonomètre gratuit pour la classe",
-    "common.back": "← Retour à Shy Safari",
+      "Une savane paisible avec un éléphant, des zèbres, un lion, une girafe et un suricate, à côté des mots Low Tide, un sonomètre gratuit pour la classe",
+    "common.back": "← Retour à Low Tide",
     "common.close": "Fermer",
     "common.cancel": "Annuler",
     "common.done": "Terminé",
@@ -1558,10 +1561,10 @@ const fr = {
     "float.openHint":
       "Afficher la scène dans une petite fenêtre au-dessus de vos diapositives ou d’autres onglets",
     "float.failed": "Impossible d’ouvrir la fenêtre flottante.",
-    "floating.title": "Shy Safari est dans une fenêtre flottante",
+    "floating.title": "Low Tide est dans une fenêtre flottante",
     "floating.instructions":
       "La scène est dans sa propre fenêtre au-dessus de vos autres onglets et continue d’écouter la classe. Gardez cet onglet ouvert : le bouton de retour à l’onglet de la fenêtre la ramène ici.",
-    "floating.return": "Ramener Shy Safari ici",
+    "floating.return": "Ramener Low Tide ici",
     "start.shy": "Chut… ces animaux sont timides !",
     "start.explain":
       "S’il y a trop de bruit, ils restent cachés. Quand la classe redevient calme, ils commencent à sortir.",
@@ -1808,54 +1811,55 @@ const fr = {
     "blocked.unsupported":
       "Ce navigateur ne peut pas utiliser de micro. Chrome, Edge et Safari fonctionnent tous.",
     "blocked.tryAgain": "Réessayer",
-    "about.pageTitle": "À propos — Shy Safari",
+    "about.pageTitle": "À propos — Low Tide",
     "about.meta":
-      "Shy Safari est un outil gratuit pour le bruit en classe, créé à l’EdTech-a-thon et géré par teacher.dev. Sans publicité ni compte.",
+      "Low Tide est le moniteur de bruit pour le lycée de McIntosh County Schools, basé sur Shy Safari de teacher.dev.",
     "about.title": "À propos",
     "about.lede":
-      "Affichez-le au tableau. Plus la classe est calme, plus il y a d’animaux.",
+      "Affichez-le au projecteur. Plus la classe est calme, plus le marais s’anime.",
     "about.originTitle": "D’où ça vient",
     "about.origin.beforeEvent":
-      "Shy Safari a commencé comme un projet de trois jours à l’",
+      "Low Tide est la version de Shy Safari de McIntosh County Schools, un outil gratuit né d’un projet de trois jours au ",
     "about.origin.afterEvent":
-      ", un événement où l’on se réunit pour créer des outils gratuits pour les classes. Il est maintenant géré par ",
-    "about.origin.afterTeacher": ", où vous trouverez aussi nos autres outils.",
+      ", un événement où l’on crée des outils gratuits pour la classe, et aujourd’hui géré par ",
+    "about.origin.afterTeacher":
+      ". Low Tide ajoute une scène de notre propre côte, des objectifs de volume pour le lycée et son propre style. Il n’est ni affilié à teacher.dev ni soutenu par lui.",
     "about.photoAlt": "Participants de l’EdTech-a-thon 2026",
     "about.purposeTitle": "Ce qu’il fait",
     "about.purpose":
-      "Affichez la savane, le récif de corail, l’espace profond, l’ère des dinosaures, la forêt, la jungle ou l’Arctique au tableau et appuyez sur Commencer. Tant que la classe reste sous l’objectif de volume, les animaux sortent un par un. S’il y a trop de bruit, ils s’enfuient. Vous pouvez changer ça dans les réglages pour que la scène se mette simplement en pause jusqu’au retour du calme. La plupart des animaux sont communs, quelques-uns sont rares, et la classe peut revoir tous ceux qu’elle a aperçus.",
+      "Affichez la côte de McIntosh, ou une autre scène, au tableau et appuyez sur Démarrer. Tant que la classe reste sous l’objectif de volume, les animaux sortent un à un. Si c’est trop bruyant, le brouillard couvre la scène et rien de nouveau n’arrive jusqu’au retour du calme. Dans les réglages, vous pouvez faire fuir les animaux à la place. La plupart sont communs, quelques-uns sont rares, et la classe peut revoir tous ceux qu’elle a repérés.",
     "about.promiseTitle": "Gratuit, vraiment",
     "about.promise":
       "C’est gratuit. Il n’y a ni version payante ni publicité, et nous ne collectons aucune donnée personnelle sur vous ou vos élèves.",
     "about.feedbackTitle": "Nous écrire",
     "about.feedback":
-      "Si quelque chose ne marche pas, ou si vous avez une idée pour Shy Safari ou pour un autre outil que vous utiliseriez en classe, envoyez-nous un e-mail.",
+      "Si quelque chose ne marche pas, ou si vous avez une idée pour Low Tide, parlez-en à l’équipe de coaching pédagogique de McIntosh County Schools.",
     "about.email": "Écrire à support@teacher.dev",
-    "privacy.pageTitle": "Confidentialité — Shy Safari",
+    "privacy.pageTitle": "Confidentialité — Low Tide",
     "privacy.meta":
-      "Ce que Shy Safari collecte, ce qu’il ne collecte pas, et pourquoi.",
+      "Ce que Low Tide collecte, ce qu’il ne collecte pas, et pourquoi.",
     "privacy.title": "Confidentialité",
     "privacy.lede":
       "Ce que nous collectons, ce que nous ne collectons pas, et pourquoi.",
     "privacy.microphone":
-      "Shy Safari écoute par le micro uniquement pour mesurer le niveau sonore de la classe. Le son est transformé en un simple niveau de volume sur cet ordinateur, instant après instant ; il n’est jamais enregistré, jamais conservé et jamais envoyé nulle part.",
+      "Low Tide écoute par le micro uniquement pour mesurer le niveau sonore de la classe. Le son est transformé en un simple niveau de volume sur cet ordinateur, instant après instant ; il n’est jamais enregistré, jamais conservé et jamais envoyé nulle part.",
     "privacy.local":
       "Il n’y a pas de compte, et nous ne collectons aucune information personnelle sur les enseignants ou les élèves. Vos réglages, votre étalonnage et les animaux aperçus par chacune de vos classes sont conservés dans le stockage local de ce navigateur, sur cet ordinateur uniquement ; effacer les données du navigateur les supprime.",
     "privacy.analytics.beforeLink":
-      "Nous utilisons Cloudflare Web Analytics pour compter les visites de façon anonyme, ce qui nous aide à comprendre comment Shy Safari est utilisé en classe. Cloudflare Web Analytics n’utilise pas de cookies, ne crée pas d’empreinte des visiteurs et ne les suit pas sur d’autres sites ; consultez la ",
-    "privacy.analytics.link": "politique de confidentialité",
+      "Low Tide n’utilise ni statistiques, ni cookies, ni pistage d’aucune sorte. Il est hébergé sur GitHub Pages ; voir la ",
+    "privacy.analytics.link": "déclaration de confidentialité de GitHub",
     "privacy.analytics.afterLink":
-      " de Cloudflare pour en savoir plus. Nous ne partageons, ne vendons ni ne transférons d’aucune autre manière les données des visiteurs à des tiers.",
-    "privacy.contact": "Des questions ou des inquiétudes ? Écrivez à ",
-    "guide.title": "Comment fonctionne Shy Safari",
+      " pour les journaux de base que tout hébergeur conserve.",
+    "privacy.contact": "Des questions ? Contactez McIntosh County Schools.",
+    "guide.title": "Comment fonctionne Low Tide",
     "guide.lede":
       "Un sonomètre gratuit pour la classe qui récompense le calme au lieu de punir le bruit.",
     "guide.whatTitle": "Ce que c'est",
     "guide.what":
-      "Shy Safari est un sonomètre pour la classe qui fonctionne dans le navigateur. Affichez-le au vidéoprojecteur ou sur le tableau interactif : il montre une savane, un récif de corail, un ciel de l'espace profond, une plaine du Crétacé, une clairière en forêt, une jungle tropicale ou une banquise arctique paisibles. Il écoute le niveau sonore de la salle grâce au micro de l'ordinateur et, tant que la classe reste sous l'objectif de volume, des animaux timides sortent un par un. C'est le contraire d'un sonomètre qui s'agite : pas de score, pas d'aiguille, pas de voyant rouge, donc rien ne rend le bruit plus intéressant que le calme.",
+      "Low Tide est un sonomètre pour la classe qui fonctionne dans le navigateur. Affichez-le au vidéoprojecteur ou sur le tableau interactif : il montre une savane, un récif de corail, un ciel de l'espace profond, une plaine du Crétacé, une clairière en forêt, une jungle tropicale ou une banquise arctique paisibles. Il écoute le niveau sonore de la salle grâce au micro de l'ordinateur et, tant que la classe reste sous l'objectif de volume, des animaux timides sortent un par un. C'est le contraire d'un sonomètre qui s'agite : pas de score, pas d'aiguille, pas de voyant rouge, donc rien ne rend le bruit plus intéressant que le calme.",
     "guide.useTitle": "L'utiliser en classe",
     "guide.use.open":
-      "Ouvrez shysafari.com sur l'ordinateur relié au vidéoprojecteur, choisissez la savane, le récif de corail, l'espace profond, la préhistoire, la forêt, la jungle ou l'Arctique, puis appuyez sur Commencer. Le navigateur demande l'accès au micro.",
+      "Ouvrez Low Tide sur l'ordinateur relié au vidéoprojecteur, choisissez la côte de McIntosh, la savane, le récif de corail, l'espace profond, la préhistoire, la forêt, la jungle ou l'Arctique, puis appuyez sur Commencer. Le navigateur demande l'accès au micro.",
     "guide.use.goal":
       "Réglez l'objectif de volume pour l'activité : Silence, Travail seul (chuchotements) ou En binôme (voix de conversation), ou faites glisser la ligne du sonomètre n'importe où entre les deux.",
     "guide.use.rate":
@@ -1869,9 +1873,9 @@ const fr = {
     "guide.tooLoud":
       "La scène se trouble, avec une brume de poussière sur la savane, une eau trouble sur le récif, des interférences dans l'espace profond, de la brume sur la rivière à la préhistoire, du brouillard entre les arbres en forêt, une averse tropicale dans la jungle et un blizzard tout blanc dans l'Arctique, et aucun nouvel animal ne sort. La suite dépend de votre choix :",
     "guide.tooLoud.flee":
-      "Les animaux s'enfuient (par défaut). La scène se fige et, tant que la salle reste trop bruyante, un animal puis quelques autres toutes les cinq secondes s'enfuient hors de l'écran. Dans l'espace profond, ils se dissolvent plutôt dans les parasites.",
+      "Les animaux s'enfuient. La scène se fige et, tant que la salle reste trop bruyante, un animal puis quelques autres toutes les cinq secondes s'enfuient hors de l'écran. Dans l'espace profond, ils se dissolvent plutôt dans les parasites.",
     "guide.tooLoud.pause":
-      "Mettre la scène en pause. Les animaux restent immobiles, rien n'est perdu, et la progression vers le prochain animal attend que la classe se calme.",
+      "Mettre la scène en pause (par défaut). Les animaux restent immobiles, rien n'est perdu, et la progression vers le prochain animal attend que la classe se calme.",
     "guide.animalsTitle": "Les animaux",
     "guide.animals":
       "La savane compte 17 animaux, des suricates et des zèbres aux girafes, hippopotames et rhinocéros, avec les lions, les léopards et les éléphants parmi les plus rares. Le récif de corail en compte 18, des poissons-clowns et hippocampes aux tortues marines et pieuvres, avec les requins-marteaux, les raies manta et les requins-baleines parmi les plus rares. L'espace profond compte 17 observations pour les plus grands, des satellites, astéroïdes et astronautes à la station spatiale, aux comètes et aux planètes comme Saturne, avec une galaxie spirale, un trou noir, un pulsar et une nébuleuse annulaire parmi les plus rares. La préhistoire compte 17 animaux de la toute fin de l'ère des dinosaures, dessinés d'après la science actuelle, des petits mammifères, lézards et raptors à plumes aux Triceratops et Ankylosaurus, avec Tyrannosaurus, Quetzalcoatlus et le géant Alamosaurus parmi les plus rares. La forêt compte 17 animaux, des tamias, rouges-gorges et hérissons aux ratons laveurs, renards et cerfs, avec un loup gris, un ours noir et un élan parmi les plus rares. La jungle compte 17 animaux de la forêt tropicale, des grenouilles venimeuses, toucans et capucins aux paresseux, aras et orangs-outans, avec les jaguars, les gorilles et les tigres parmi les plus rares. L'Arctique compte 17 animaux, des lemmings, macareux et renards arctiques aux caribous, morses et bélugas, avec les ours polaires, les narvals et les baleines boréales parmi les plus rares. Les animaux communs arrivent souvent et les plus rares sont un vrai événement que beaucoup de séances ne verront pas. Chaque scène garde ses propres animaux, et la collection se souvient de tous ceux que la classe a aperçus.",
@@ -1879,9 +1883,9 @@ const fr = {
     "guide.for":
       "Pour les enseignants de tous niveaux qui veulent un repère visuel et apaisant du niveau de voix pendant le travail autonome, la lecture, les évaluations, les ateliers ou le travail de groupe. Toute la classe partage un seul écran et les élèves n'ont besoin de rien.",
     "guide.faqTitle": "Questions fréquentes",
-    "guide.faq.free.q": "Shy Safari est-il gratuit ?",
+    "guide.faq.free.q": "Low Tide est-il gratuit ?",
     "guide.faq.free.a":
-      "Oui. Pas de paiement, pas de publicité, pas de version premium. Il est né de l'EdTech-a-thon, une communauté qui crée des outils gratuits pour les classes, et il est maintenu par teacher.dev.",
+      "Oui. Pas de paiement, pas de publicité, pas de version premium. C'est la version de McIntosh County Schools de Shy Safari, né de l'EdTech-a-thon et maintenu par teacher.dev.",
     "guide.faq.record.q": "Est-ce qu'il enregistre la classe ?",
     "guide.faq.record.a":
       "Non. Le micro sert uniquement à mesurer le niveau sonore de la salle, sous la forme d'un seul nombre, instant après instant, sur votre ordinateur. Rien n'est enregistré, conservé ni envoyé nulle part.",
@@ -1896,7 +1900,7 @@ const fr = {
       "L'anglais, l'espagnol et le français. Il suit la langue du navigateur, et vous pouvez la changer depuis le menu en haut de l'écran.",
     "guide.faq.meter.q": "En quoi est-ce différent d'un sonomètre ?",
     "guide.faq.meter.a":
-      "Un sonomètre montre à la classe à quel point elle est bruyante, ce qui peut transformer le bruit en jeu. Shy Safari ne montre qu'une scène paisible qui se remplit peu à peu d'animaux : ce que la classe voit, c'est la récompense du travail silencieux, et il n'y a aucun score à battre.",
+      "Un sonomètre montre à la classe à quel point elle est bruyante, ce qui peut transformer le bruit en jeu. Low Tide ne montre qu'une scène paisible qui se remplit peu à peu d'animaux : ce que la classe voit, c'est la récompense du travail silencieux, et il n'y a aucun score à battre.",
   },
   scenes: {
     space: {
