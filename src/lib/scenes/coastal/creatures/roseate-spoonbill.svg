@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 104">
+  <ellipse cx="42" cy="104" rx="22" ry="3" fill="#2b2b3a" opacity="0.16"/>
+  <path d="M37 66 L 34 104 L 38 104 L 41 66 Z M47 66 L 49 104 L 53 104 L 51 66 Z" fill="#ef476f"/>
+  <path d="M29 104 L 34 100 L 40 104 Z M45 104 L 49 100 L 56 104 Z" fill="#ef476f"/>
+  <!-- Pink body, with a deeper pink shoulder. -->
+  <path d="M8 56 C 14 46, 26 40, 40 40 C 54 40, 64 46, 64 56 C 64 66, 54 72, 40 72 C 24 72, 12 66, 8 56 Z" fill="#ff7a8a"/>
+  <path d="M8 56 C 14 50, 22 48, 30 48 C 24 52, 18 58, 14 64 C 11 62, 9 59, 8 56 Z" fill="#ef476f"/>
+  <path d="M8 56 C 12 54, 18 56, 26 58 C 18 60, 10 60, 6 60 Z" fill="#ffd166" opacity="0.8"/>
+  <path d="M12 66 C 22 72, 50 74, 62 62 C 56 70, 48 74, 38 74 C 26 74, 16 70, 12 66 Z" fill="#2b2b3a" opacity="0.14"/>
+  <!-- White neck, and the pale green bare head. -->
+  <path d="M54 44 C 60 38, 62 30, 62 24 C 62 18, 66 14, 72 14 L 76 22 C 72 24, 70 28, 70 34 C 70 40, 66 46, 60 50 Z" fill="#ffffff"/>
+  <ellipse cx="74" cy="18" rx="8" ry="7" fill="#ffffff"/>
+  <path d="M70 13 C 74 11, 80 12, 82 16 C 80 20, 76 21, 72 19 Z" fill="#3fae6d" opacity="0.5"/>
+  <!-- The flat, spoon-tipped bill. -->
+  <path d="M80 16 L 92 20 C 96 20, 100 22, 100 25 C 100 28, 96 29, 92 27 L 80 22 Z" fill="#c3ccd6"/>
+  <path d="M80 20 L 92 25 C 96 27, 100 26, 100 25 C 100 28, 96 29, 92 27 L 80 22 Z" fill="#2b2b3a" opacity="0.3"/>
+  <circle cx="76" cy="16.5" r="2.4" fill="#ef476f"/>
+  <circle cx="76" cy="16.5" r="1.7" fill="#2b2b3a"/>
+  <circle cx="75.5" cy="16" r="0.6" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40">
+  <ellipse cx="32" cy="40" rx="24" ry="3" fill="#2b2b3a" opacity="0.16"/>
+  <!-- Legs, four each side. -->
+  <path d="M18 28 L 8 34 L 6 40 L 9 40 L 11 36 L 19 31 Z M18 31 L 11 38 L 11 40 L 14 40 L 15 38 L 20 33 Z M40 28 L 48 33 L 50 40 L 53 40 L 51 32 L 41 26 Z M40 31 L 45 37 L 45 40 L 48 40 L 48 36 L 41 29 Z" fill="#8a6a4f"/>
+  <!-- The carapace. -->
+  <path d="M17 30 C 15 22, 20 17, 32 17 C 44 17, 49 22, 47 30 C 44 34, 20 34, 17 30 Z" fill="#8a6a4f"/>
+  <path d="M19 24 C 22 19, 42 19, 45 24 C 38 22, 26 22, 19 24 Z" fill="#c48e74"/>
+  <path d="M17 30 C 20 34, 44 34, 47 30 C 44 31, 20 31, 17 30 Z" fill="#2b2b3a" opacity="0.25"/>
+  <!-- Eyestalks. -->
+  <rect x="25" y="9" width="2.4" height="10" rx="1.2" fill="#8a6a4f"/>
+  <rect x="36.6" y="9" width="2.4" height="10" rx="1.2" fill="#8a6a4f"/>
+  <circle cx="26.2" cy="9" r="3" fill="#2b2b3a"/>
+  <circle cx="25.4" cy="8.2" r="0.9" fill="#ffffff"/>
+  <circle cx="37.8" cy="9" r="3" fill="#2b2b3a"/>
+  <circle cx="37" cy="8.2" r="0.9" fill="#ffffff"/>
+  <!-- The little claw, and the famous big one. -->
+  <path d="M18 26 C 13 25, 11 21, 13 18 C 15 17, 17 19, 17 22 Z" fill="#c48e74"/>
+  <path d="M46 26 C 50 26, 52 22, 52 18 L 50 16 C 49 20, 48 22, 45 23 Z" fill="#e6c79a"/>
+  <path d="M50 18 C 50 8, 58 4, 63 8 C 64 12, 62 18, 56 20 C 54 21, 51 20, 50 18 Z" fill="#f4f1de"/>
+  <path d="M52 17 C 55 14, 59 12, 62 11 C 61 15, 58 18, 55 19 Z" fill="#ffd166" opacity="0.55"/>
+  <path d="M50 18 C 51 20, 54 21, 56 20 C 62 18, 64 12, 63 8 C 62 14, 58 17, 50 18 Z" fill="#2b2b3a" opacity="0.15"/>
+</svg>

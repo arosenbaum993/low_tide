@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 158">
+  <!-- A Darien shrimp boat heading out, booms up, drawn from the waterline
+       up. -->
+  <!-- Outrigger booms in a V, with their nets hanging. -->
+  <path d="M118 102 L 40 26 L 43 23 L 122 99 Z M124 100 L 200 18 L 203 21 L 128 103 Z" fill="#5f6b7d"/>
+  <path d="M40 26 L 26 62 L 54 58 Z M200 18 L 186 56 L 216 54 Z" fill="#3f8f5a" opacity="0.85"/>
+  <path d="M40 26 L 33 60 L 26 62 Z M200 18 L 196 55 L 186 56 Z" fill="#2b2b3a" opacity="0.2"/>
+  <!-- The mast. -->
+  <rect x="118" y="30" width="7" height="90" fill="#8f7f6c"/>
+  <rect x="104" y="44" width="36" height="4" rx="2" fill="#8f7f6c"/>
+  <!-- Wheelhouse, forward. -->
+  <path d="M150 104 L 152 72 C 152 68, 155 66, 159 66 L 196 66 C 200 66, 202 68, 202 72 L 204 106 Z" fill="#f4f1de"/>
+  <path d="M146 68 L 208 68 L 206 62 L 148 62 Z" fill="#c8463f"/>
+  <rect x="160" y="74" width="12" height="10" rx="1.5" fill="#3fa9c9"/>
+  <rect x="178" y="74" width="12" height="10" rx="1.5" fill="#3fa9c9"/>
+  <rect x="194" y="74" width="6" height="10" rx="1.5" fill="#3fa9c9"/>
+  <path d="M190 68 L 202 68 L 204 106 L 194 106 Z" fill="#2b2b3a" opacity="0.1"/>
+  <!-- The hull, with its high, flared bow. -->
+  <path d="M6 112 C 6 104, 10 100, 18 100 L 200 100 C 220 98, 236 92, 248 82 C 248 104, 240 128, 222 144 C 214 152, 204 156, 192 158 L 30 158 C 16 152, 8 134, 6 112 Z" fill="#ffffff"/>
+  <path d="M6 112 C 80 108, 170 108, 246 96 C 247 92, 248 86, 248 82 C 236 92, 220 98, 200 100 L 18 100 C 10 100, 6 104, 6 112 Z" fill="#c8463f"/>
+  <path d="M30 158 C 22 150, 16 140, 12 130 L 238 124 C 234 132, 228 140, 222 144 C 214 152, 204 156, 192 158 Z" fill="#2b2b3a" opacity="0.12"/>
+  <path d="M12 144 C 80 142, 180 140, 232 136 L 230 140 C 180 144, 80 146, 14 148 Z" fill="#c8463f" opacity="0.8"/>
+</svg>

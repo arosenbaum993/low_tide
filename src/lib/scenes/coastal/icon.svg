@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs><clipPath id="icon-coastal-tile"><rect width="48" height="48" rx="11"/></clipPath></defs>
+  <g clip-path="url(#icon-coastal-tile)">
+    <rect width="48" height="48" fill="#9fc0d6"/>
+    <rect y="14" width="48" height="10" fill="#f3dcb4"/>
+    <circle cx="34" cy="22" r="5" fill="#fff1cf"/>
+    <path d="M0 22 C 8 19, 16 19, 22 21 C 30 19, 40 20, 48 21 L 48 25 L 0 25 Z" fill="#5f7d68"/>
+    <path d="M9 25 L 10 13 L 13 13 L 14 25 Z" fill="#f4f1de"/>
+    <path d="M9.3 21 L 13.7 21 L 13.5 18 L 9.5 18 Z" fill="#c8463f"/>
+    <rect x="9.5" y="11" width="4" height="2" fill="#c8463f"/>
+    <rect y="25" width="48" height="8" fill="#5d8ea6"/>
+    <rect y="33" width="48" height="15" fill="#a88c66"/>
+    <path d="M4 48 Q 2 40, 1 34 Q 5 40, 8 48 Z M40 48 Q 42 40, 46 35 Q 44 41, 44 48 Z" fill="#98a556"/>
+  </g>
+</svg>

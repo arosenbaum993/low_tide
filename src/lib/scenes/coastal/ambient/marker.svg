@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 120">
+  <!-- A green channel marker on its post, drawn from the waterline up. -->
+  <rect x="17" y="28" width="6" height="92" fill="#7d6d5c"/>
+  <rect x="20" y="28" width="3" height="92" fill="#2b2b3a" opacity="0.18"/>
+  <rect x="4" y="4" width="32" height="28" rx="2" fill="#3f8f5a"/>
+  <rect x="8" y="8" width="24" height="20" rx="1" fill="#2e7a49"/>
+  <rect x="4" y="26" width="32" height="6" fill="#2b2b3a" opacity="0.18"/>
+</svg>

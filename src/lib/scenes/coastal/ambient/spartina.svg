@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 120">
+  <!-- A clump of smooth cordgrass on the mud, rooted on the bottom edge so
+       it sways about its root. -->
+  <path d="M12 120 C 26 112, 64 112, 78 120 Z" fill="#2b2b3a" opacity="0.14"/>
+  <path d="M30 120 Q 8 84, 2 40 Q 16 84, 40 120 Z" fill="#7f8c4a"/>
+  <path d="M52 120 Q 78 86, 86 46 Q 80 88, 62 120 Z" fill="#7f8c4a"/>
+  <path d="M34 120 Q 18 66, 20 8 Q 30 66, 46 120 Z" fill="#98a556"/>
+  <path d="M44 120 Q 58 70, 68 16 Q 64 74, 56 120 Z" fill="#98a556"/>
+  <path d="M38 120 Q 36 70, 44 22 Q 46 72, 50 120 Z" fill="#c2bd6c"/>
+  <path d="M26 120 Q 22 92, 12 70 Q 26 92, 34 120 Z" fill="#c2bd6c"/>
+</svg>

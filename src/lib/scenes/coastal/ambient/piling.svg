@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 120">
+  <!-- What is left of an old dock: three weathered pilings standing in the
+       water, drawn from the waterline up. -->
+  <rect x="4" y="34" width="13" height="86" rx="3" fill="#7d6d5c"/>
+  <rect x="24" y="14" width="14" height="106" rx="3" fill="#8f7f6c"/>
+  <rect x="45" y="46" width="12" height="74" rx="3" fill="#7d6d5c"/>
+  <rect x="31" y="14" width="7" height="106" fill="#2b2b3a" opacity="0.16"/>
+  <rect x="4" y="100" width="53" height="20" fill="#2b2b3a" opacity="0.18"/>
+  <ellipse cx="31" cy="15" rx="7" ry="2.4" fill="#b3a28c"/>
+  <ellipse cx="10.5" cy="35" rx="6.5" ry="2.2" fill="#b3a28c"/>
+  <ellipse cx="51" cy="47" rx="6" ry="2" fill="#b3a28c"/>
+</svg>

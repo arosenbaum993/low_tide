@@ -1,0 +1,157 @@
+/* The coastal Scene's own styles: its Ambient Life, its page colour and its
+   Too Loud sea fog. Its Creatures are drawn in the savanna's style and move
+   their parts with the shared keyframes (routes/layout.css,
+   scenes/savanna/creatures.css). Every class and keyframe here is prefixed
+   `coastal-`, so nothing leaks into another Scene. */
+
+/* --- Ambient Life -------------------------------------------------------- */
+
+@keyframes coastal-sky-drift {
+  from {
+    transform: translateX(min(-20cqw, -100%));
+  }
+  to {
+    transform: translateX(110cqw);
+  }
+}
+
+/* Light on the ripples comes and goes. */
+@keyframes coastal-glint {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes coastal-grass {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+/* Inlined artwork takes its size from the element placing it; see
+   routes/layout.css. */
+.coastal-cloud > svg,
+.coastal-flock > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.coastal-glints > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.coastal-grass > svg {
+  display: block;
+  height: 100%;
+  width: auto;
+}
+
+.coastal-cloud {
+  left: 0;
+  animation: coastal-sky-drift linear infinite;
+}
+
+.coastal-flock {
+  left: 0;
+  opacity: 0.8;
+  animation: coastal-sky-drift linear infinite;
+}
+
+/* The glints cover the sound, from the island's foot to the mud. */
+.coastal-glints {
+  top: 51.5%;
+  height: 9.5%;
+  left: var(--world-left);
+  width: calc(100 * var(--wu));
+  animation: coastal-glint ease-in-out infinite;
+}
+
+.coastal-grass {
+  /* Solid, not faded, so one piece of scenery never shows through another.
+     It stays subordinate through its muted colours instead. */
+  transform-origin: bottom center;
+  animation: coastal-grass ease-in-out infinite alternate;
+}
+
+/* --- The page and Too Loud ---------------------------------------------- */
+
+html:has(.scene-stage[data-scene="coastal"]),
+html:has(.scene-stage[data-scene="coastal"]) body {
+  background: #b59a74;
+}
+
+/* Before the Scene mounts, a rough copy of its backdrop, so a reload of a
+   saved coastal Scene doesn't flash another one (see app.html). */
+html[data-scene="coastal"]:not(:has(.scene-stage)) body {
+  background: linear-gradient(
+    #4f7fa8 0%,
+    #9fc0d6 22%,
+    #f3dcb4 40%,
+    #f4bf8f 50%,
+    #5f7d68 50%,
+    #5f7d68 51%,
+    #9cbfcc 51%,
+    #5d8ea6 61%,
+    #b59a74 61%,
+    #8a6f50 100%
+  );
+}
+
+/* Too Loud: sea fog rolls in off the sound. The world goes grey and soft,
+   thickest over the water and the far island, so the animals are still
+   there to see but the view has closed in. The fog is painted once and
+   never animated. */
+.scene-stage[data-scene="coastal"][data-murky="true"] {
+  filter: saturate(0.5) brightness(1.03) contrast(0.82) blur(1px);
+}
+
+.scene-stage[data-scene="coastal"] .too-loud-veil {
+  background:
+    radial-gradient(
+      ellipse 70% 22% at 30% 52%,
+      rgb(236 238 236 / 0.9),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 60% 18% at 78% 58%,
+      rgb(236 238 236 / 0.85),
+      transparent 70%
+    ),
+    linear-gradient(
+      to bottom,
+      rgb(228 231 230 / 0.55) 0%,
+      rgb(232 234 233 / 0.95) 50%,
+      rgb(228 231 230 / 0.7) 70%,
+      rgb(228 231 230 / 0.45) 100%
+    );
+}
+
+.scene-stage[data-scene="coastal"][data-murky="true"] .too-loud-veil {
+  opacity: 0.5;
+}
+
+/* When animals run away the freeze and the bolting carry the message, so
+   the fog is only a hint (the veil's own opacity is set in layout.css). */
+.scene-stage[data-scene="coastal"][data-scares="true"][data-murky="true"] {
+  filter: saturate(0.8) brightness(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coastal-cloud,
+  .coastal-flock,
+  .coastal-glints,
+  .coastal-grass {
+    animation: none;
+  }
+}

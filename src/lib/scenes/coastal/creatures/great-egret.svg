@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 120">
+  <ellipse cx="38" cy="120" rx="22" ry="3" fill="#2b2b3a" opacity="0.16"/>
+  <!-- Long black legs. -->
+  <path d="M33 70 L 30 120 L 33 120 L 37 70 Z M42 70 L 44 120 L 47 120 L 46 70 Z" fill="#2b2b3a"/>
+  <path d="M26 120 L 30 116 L 35 120 Z M40 120 L 44 116 L 50 120 Z" fill="#2b2b3a"/>
+  <!-- White body, plumes trailing behind. -->
+  <path d="M4 66 C 14 64, 22 62, 28 58 C 36 54, 50 52, 56 56 C 60 62, 56 72, 46 76 C 36 79, 20 76, 4 66 Z" fill="#ffffff"/>
+  <path d="M4 66 C 20 76, 36 79, 46 76 C 34 74, 20 72, 4 66 Z" fill="#2b2b3a" opacity="0.14"/>
+  <path d="M2 70 C 10 68, 18 68, 26 70 C 18 71, 10 72, 2 70 Z" fill="#f4f1de"/>
+  <!-- The S of the neck. -->
+  <path d="M50 56 C 58 50, 60 42, 56 34 C 52 26, 54 16, 62 12 L 68 18 C 62 22, 61 28, 64 34 C 68 44, 64 54, 56 60 Z" fill="#ffffff"/>
+  <path d="M56 34 C 52 26, 54 16, 62 12 L 63 14 C 57 18, 56 26, 59 33 Z" fill="#2b2b3a" opacity="0.1"/>
+  <ellipse cx="66" cy="13" rx="7" ry="5.5" fill="#ffffff"/>
+  <!-- Yellow dagger bill. -->
+  <path d="M71 10 L 90 13 L 71 16 Z" fill="#ffd166"/>
+  <path d="M71 13 L 90 13 L 71 16 Z" fill="#ff9f5a" opacity="0.4"/>
+  <circle cx="67.5" cy="11.5" r="2.4" fill="#2b2b3a"/>
+  <circle cx="66.9" cy="10.9" r="0.7" fill="#ffffff"/>
+</svg>

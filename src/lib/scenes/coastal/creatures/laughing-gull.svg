@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 8 140 80">
+  <g class="part-wings part-wings-far" style="transform-box: fill-box; transform-origin: 75% 95%">
+    <path d="M118 66 C 112 52, 104 40, 96 30 C 92 24, 88 18, 84 12 C 82 9, 78 11, 79 14 C 84 26, 92 40, 98 52 C 102 60, 104 64, 106 70 Z" fill="#5f6b7d"/>
+    <path d="M84 12 C 82 9, 78 11, 79 14 C 81 19, 83 23, 86 28 C 88 26, 90 24, 92 22 C 89 18, 87 15, 84 12 Z" fill="#2b2b3a"/>
+  </g>
+  <path d="M84 68 C 68 66, 50 64, 30 62 C 27 62, 27 66, 30 66 C 48 69, 66 72, 84 76 Z" fill="#ffffff"/>
+  <path d="M30 62 C 27 62, 27 66, 30 66 L 40 67 L 40 63 Z" fill="#2b2b3a"/>
+  <ellipse cx="104" cy="70" rx="32" ry="11" fill="#ffffff"/>
+  <path d="M72 70 A32 11 0 0 0 136 70 C 120 78, 90 78, 72 70 Z" fill="#2b2b3a" opacity="0.12"/>
+  <path d="M74 66 C 90 60, 120 60, 134 66 C 120 68, 90 69, 74 66 Z" fill="#8fa3bb"/>
+  <!-- The black hood of a laughing gull in summer. -->
+  <circle cx="136" cy="60" r="13" fill="#3a4250"/>
+  <path d="M146 60 C 152 60, 158 62, 160 64 C 158 66, 152 67, 146 66 Z" fill="#c8463f"/>
+  <path d="M124 64 C 128 72, 140 74, 146 68 C 140 72, 130 72, 124 64 Z" fill="#ffffff"/>
+  <path d="M137 54 C 140 52, 144 53, 145 56 C 142 55, 139 55, 137 54 Z M137 62 C 140 64, 143 64, 145 62 C 142 63, 139 63, 137 62 Z" fill="#ffffff" opacity="0.9"/>
+  <circle cx="141" cy="58" r="3.6" fill="#2b2b3a"/>
+  <circle cx="140" cy="57" r="1" fill="#ffffff"/>
+  <g class="part-wings" style="transform-box: fill-box; transform-origin: 80% 95%">
+    <path d="M122 68 C 112 54, 98 42, 84 34 C 72 27, 60 18, 50 10 C 46 7, 42 11, 45 14 C 56 28, 70 42, 84 54 C 90 60, 94 66, 98 72 C 106 76, 118 76, 122 68 Z" fill="#8fa3bb"/>
+    <path d="M70 26 C 62 20, 56 15, 50 10 C 46 7, 42 11, 45 14 C 50 20, 56 26, 62 32 C 64 30, 67 28, 70 26 Z" fill="#2b2b3a"/>
+    <circle cx="52" cy="14" r="1.5" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="coastal-backdrop-sky" x1="0" y1="0" x2="0" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f7fa8"/>
+      <stop offset="0.45" stop-color="#9fc0d6"/>
+      <stop offset="0.8" stop-color="#f3dcb4"/>
+      <stop offset="1" stop-color="#f4bf8f"/>
+    </linearGradient>
+    <linearGradient id="coastal-backdrop-water" x1="0" y1="548" x2="0" y2="670" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9cbfcc"/>
+      <stop offset="1" stop-color="#5d8ea6"/>
+    </linearGradient>
+    <linearGradient id="coastal-backdrop-mud" x1="0" y1="660" x2="0" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b59a74"/>
+      <stop offset="1" stop-color="#8a6f50"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Late afternoon over Sapelo Sound: blue overhead, so white birds read
+       against it, warming to gold at the horizon. -->
+  <rect x="0" y="0" width="1920" height="1080" fill="url(#coastal-backdrop-sky)"/>
+
+  <!-- The sun, low over the island, with a soft glow round it. -->
+  <circle cx="1430" cy="470" r="150" fill="#ffe2a8" opacity="0.18"/>
+  <circle cx="1430" cy="470" r="92" fill="#ffe2a8" opacity="0.3"/>
+  <circle cx="1430" cy="470" r="50" fill="#fff1cf"/>
+
+  <!-- The far island: a hazy back row of pines and live oaks, then a nearer,
+       darker row, with a thin edge of marsh along its foot. -->
+  <path d="M0 512 C 40 500, 70 488, 104 492 C 130 470, 168 470, 190 488 C 214 476, 246 478, 262 494 C 300 486, 352 490, 392 500 C 430 480, 470 482, 500 498 C 540 492, 590 498, 640 506 C 700 500, 760 506, 820 514 C 900 512, 980 518, 1060 522 C 1140 516, 1220 520, 1300 526 C 1380 520, 1460 522, 1540 516 C 1600 500, 1660 498, 1700 508 C 1740 492, 1800 490, 1840 504 C 1870 498, 1900 500, 1920 506 L 1920 556 L 0 556 Z" fill="#8aa292"/>
+  <path d="M0 528 C 30 520, 60 514, 90 518 C 116 504, 150 506, 170 520 C 200 512, 236 514, 256 526 C 300 520, 350 522, 400 530 C 450 520, 500 522, 540 532 C 620 530, 700 534, 780 538 C 880 536, 980 540, 1080 542 C 1180 538, 1280 540, 1380 542 C 1480 538, 1560 536, 1620 530 C 1660 520, 1710 518, 1750 528 C 1790 518, 1850 516, 1920 524 L 1920 556 L 0 556 Z" fill="#5f7d68"/>
+  <!-- Two tall pines beside the lighthouse. -->
+  <path d="M232 528 L 246 470 L 260 528 Z M402 530 L 414 482 L 426 530 Z" fill="#5f7d68"/>
+  <path d="M0 548 C 300 544, 700 545, 1000 547 C 1400 549, 1700 545, 1920 547 L 1920 556 L 0 556 Z" fill="#a8a76a"/>
+
+  <!-- Sapelo's lighthouse, red and white, small with distance. -->
+  <path d="M316 548 L 322 432 L 342 432 L 348 548 Z" fill="#f4f1de"/>
+  <path d="M316.6 536 L 347.4 536 L 346.5 518 L 317.5 518 Z M318.4 500 L 345.6 500 L 344.6 482 L 319.4 482 Z M320.2 464 L 343.8 464 L 342.9 446 L 321.1 446 Z" fill="#c8463f"/>
+  <path d="M332 432 L 342 432 L 348 548 L 336 548 Z" fill="#2b2b3a" opacity="0.14"/>
+  <rect x="318" y="426" width="28" height="6" rx="2" fill="#2b2b3a"/>
+  <rect x="323" y="410" width="18" height="16" fill="#ffe2a8"/>
+  <path d="M321 411 C 323 400, 341 400, 343 411 Z" fill="#c8463f"/>
+  <rect x="331" y="396" width="2" height="6" fill="#2b2b3a"/>
+
+  <!-- The sound, pale where it meets the sky and deeper towards the shore. -->
+  <rect x="0" y="550" width="1920" height="125" fill="url(#coastal-backdrop-water)"/>
+  <!-- The sun's path across the water. -->
+  <g fill="#fff1cf">
+    <rect x="1392" y="560" width="76" height="3" rx="1.5" opacity="0.7"/>
+    <rect x="1376" y="574" width="54" height="3" rx="1.5" opacity="0.6"/>
+    <rect x="1444" y="580" width="42" height="3" rx="1.5" opacity="0.55"/>
+    <rect x="1402" y="594" width="62" height="4" rx="2" opacity="0.5"/>
+    <rect x="1360" y="612" width="44" height="4" rx="2" opacity="0.4"/>
+    <rect x="1438" y="620" width="58" height="4" rx="2" opacity="0.4"/>
+    <rect x="1390" y="640" width="40" height="4" rx="2" opacity="0.3"/>
+  </g>
+
+  <!-- The mud the tide has left: warm and wet, darker underfoot. -->
+  <path d="M0 662 C 220 652, 420 668, 640 660 C 860 652, 1080 668, 1300 660 C 1520 652, 1740 666, 1920 658 L 1920 1080 L 0 1080 Z" fill="url(#coastal-backdrop-mud)"/>
+  <!-- The waterline's wet sheen along the edge of the mud. -->
+  <path d="M0 662 C 220 652, 420 668, 640 660 C 860 652, 1080 668, 1300 660 C 1520 652, 1740 666, 1920 658 L 1920 672 C 1740 680, 1520 666, 1300 674 C 1080 682, 860 666, 640 674 C 420 682, 220 666, 0 676 Z" fill="#cbb594"/>
+
+  <!-- Spartina along the near shore: the marsh's green edge. -->
+  <path d="M0 690 C 60 676, 120 682, 180 674 C 240 668, 300 680, 360 676 L 380 700 C 260 706, 120 704, 0 708 Z" fill="#8f9c55"/>
+  <path d="M1500 684 C 1580 670, 1660 676, 1740 668 C 1800 664, 1860 672, 1920 668 L 1920 704 C 1800 702, 1640 700, 1490 700 Z" fill="#8f9c55"/>
+  <path d="M0 690 C 60 676, 120 682, 180 674 C 240 668, 300 680, 360 676 L 364 682 C 300 686, 240 676, 180 682 C 120 690, 60 684, 0 696 Z" fill="#c2bd6c"/>
+  <path d="M1500 684 C 1580 670, 1660 676, 1740 668 C 1800 664, 1860 672, 1920 668 L 1920 674 C 1860 678, 1800 670, 1740 676 C 1660 684, 1580 678, 1504 690 Z" fill="#c2bd6c"/>
+
+  <!-- Long streaks of wet shine across the flat. -->
+  <g fill="#d6c3a0">
+    <ellipse cx="520" cy="736" rx="210" ry="7" opacity="0.5"/>
+    <ellipse cx="1180" cy="760" rx="260" ry="8" opacity="0.45"/>
+    <ellipse cx="300" cy="842" rx="240" ry="10" opacity="0.35"/>
+    <ellipse cx="1500" cy="870" rx="300" ry="11" opacity="0.35"/>
+    <ellipse cx="860" cy="960" rx="340" ry="12" opacity="0.25"/>
+  </g>
+
+  <!-- Tide pools holding the sky. -->
+  <g>
+    <ellipse cx="780" cy="790" rx="120" ry="16" fill="#9fbccb"/>
+    <ellipse cx="760" cy="786" rx="60" ry="5" fill="#f3dcb4" opacity="0.6"/>
+    <ellipse cx="1620" cy="800" rx="90" ry="12" fill="#9fbccb"/>
+    <ellipse cx="1606" cy="797" rx="40" ry="4" fill="#f3dcb4" opacity="0.6"/>
+    <ellipse cx="420" cy="930" rx="150" ry="22" fill="#90b0c0"/>
+    <ellipse cx="396" cy="924" rx="70" ry="7" fill="#f3dcb4" opacity="0.55"/>
+    <ellipse cx="1250" cy="1010" rx="190" ry="26" fill="#90b0c0"/>
+    <ellipse cx="1220" cy="1003" rx="90" ry="8" fill="#f3dcb4" opacity="0.5"/>
+  </g>
+</svg>

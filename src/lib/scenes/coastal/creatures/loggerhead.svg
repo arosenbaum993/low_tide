@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 56">
+  <ellipse cx="66" cy="56" rx="54" ry="4" fill="#2b2b3a" opacity="0.16"/>
+  <!-- A loggerhead sea turtle hauling itself up the flat: the big
+       reddish-brown shell, its broad head, and flippers dug into the mud. -->
+  <path d="M10 40 C 4 44, 2 50, 6 54 C 14 56, 22 52, 26 46 Z" fill="#b9875a"/>
+  <path d="M80 44 C 88 50, 100 56, 112 56 C 114 52, 106 46, 96 42 Z" fill="#b9875a"/>
+  <path d="M96 30 C 104 22, 118 20, 128 24 C 136 28, 136 38, 128 42 C 120 46, 108 44, 100 40 Z" fill="#c48e74"/>
+  <path d="M104 24 C 112 20, 122 20, 128 24 C 120 24, 112 25, 104 28 Z" fill="#8a6a4f" opacity="0.6"/>
+  <path d="M120 40 C 126 40, 132 38, 134 34 C 134 38, 130 42, 124 43 Z" fill="#2b2b3a" opacity="0.35"/>
+  <path d="M106 40 C 112 44, 122 44, 128 42 C 120 46, 110 45, 106 40 Z" fill="#e6c79a"/>
+  <circle cx="122" cy="29" r="3.4" fill="#2b2b3a"/>
+  <circle cx="121" cy="28" r="1" fill="#ffffff"/>
+  <!-- The shell. -->
+  <path d="M8 40 C 10 20, 32 6, 58 6 C 84 6, 104 20, 106 40 Z" fill="#b9875a"/>
+  <g fill="#8a6a4f">
+    <path d="M38 36 L 42 18 L 58 14 L 74 18 L 78 36 Z" opacity="0.55"/>
+    <path d="M14 36 C 16 28, 22 22, 30 18 L 34 36 Z M82 36 L 86 18 C 94 22, 100 28, 102 36 Z" opacity="0.4"/>
+  </g>
+  <path d="M30 10 C 44 6, 64 6, 80 10 C 64 10, 46 10, 30 10 Z" fill="#ffffff" opacity="0.2"/>
+  <path d="M6 40 L 108 40 C 108 44, 104 46, 98 46 L 14 46 C 8 46, 6 44, 6 40 Z" fill="#e6c79a"/>
+  <path d="M40 46 C 44 52, 52 56, 62 56 C 64 52, 58 48, 52 46 Z" fill="#8a6a4f"/>
+</svg>

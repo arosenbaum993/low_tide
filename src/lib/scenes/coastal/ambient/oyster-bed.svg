@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 46">
+  <!-- A clump of oysters exposed by the tide, rough grey shells piled on
+       one another. -->
+  <ellipse cx="80" cy="42" rx="78" ry="5" fill="#2b2b3a" opacity="0.14"/>
+  <path d="M8 44 C 10 34, 22 28, 34 32 C 40 22, 56 20, 64 28 C 72 16, 92 16, 98 26 C 108 20, 126 22, 132 32 C 144 30, 154 36, 154 44 Z" fill="#8f8a7e"/>
+  <path d="M20 40 C 22 33, 30 30, 38 34 L 44 40 Z M56 36 C 58 26, 70 24, 76 30 L 80 38 Z M98 34 C 102 26, 114 26, 118 32 L 120 40 Z M126 42 C 128 36, 138 34, 144 40 Z" fill="#c3c0b2"/>
+  <path d="M30 30 C 34 22, 46 22, 48 30 L 40 34 Z M84 24 C 88 16, 98 18, 98 26 L 90 28 Z M110 30 C 114 24, 124 26, 124 32 Z" fill="#e3ddca"/>
+  <path d="M8 44 C 40 38, 120 38, 154 44 Z" fill="#2b2b3a" opacity="0.18"/>
+</svg>

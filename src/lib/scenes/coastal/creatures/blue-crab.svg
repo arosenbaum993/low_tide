@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 42">
+  <ellipse cx="45" cy="42" rx="34" ry="3.5" fill="#2b2b3a" opacity="0.16"/>
+  <!-- Walking legs, and the flat paddles at the back. -->
+  <path d="M26 30 L 14 36 L 12 42 L 15 42 L 17 38 L 28 33 Z M30 32 L 22 39 L 22 42 L 25 42 L 26 40 L 32 34 Z M64 30 L 76 36 L 78 42 L 75 42 L 73 38 L 62 33 Z M60 32 L 68 39 L 68 42 L 65 42 L 64 40 L 58 34 Z" fill="#5a7f9a"/>
+  <path d="M22 28 C 14 30, 8 34, 6 38 C 12 38, 18 34, 24 31 Z M68 28 C 76 30, 82 34, 84 38 C 78 38, 72 34, 66 31 Z" fill="#4ecdc4" opacity="0.7"/>
+  <!-- Claws, blue with red-tipped fingers. -->
+  <path d="M22 24 C 14 22, 8 16, 10 10 C 14 8, 18 12, 20 16 C 22 18, 24 20, 26 22 Z" fill="#3fa9c9"/>
+  <path d="M10 10 C 6 8, 4 4, 6 2 C 9 2, 12 5, 13 9 Z M14 9 C 14 5, 17 2, 20 3 C 20 6, 18 9, 16 11 Z" fill="#ef476f"/>
+  <path d="M68 24 C 76 22, 82 16, 80 10 C 76 8, 72 12, 70 16 C 68 18, 66 20, 64 22 Z" fill="#3fa9c9"/>
+  <path d="M80 10 C 84 8, 86 4, 84 2 C 81 2, 78 5, 77 9 Z M76 9 C 76 5, 73 2, 70 3 C 70 6, 72 9, 74 11 Z" fill="#ef476f"/>
+  <!-- The wide shell, with its two side points. -->
+  <path d="M10 22 C 22 20, 30 14, 45 14 C 60 14, 68 20, 80 22 C 74 26, 68 32, 58 34 C 50 35.5, 40 35.5, 32 34 C 22 32, 16 26, 10 22 Z" fill="#5f7d8f"/>
+  <path d="M18 22 C 28 19, 34 16, 45 16 C 56 16, 62 19, 72 22 C 60 21, 54 20, 45 20 C 36 20, 30 21, 18 22 Z" fill="#8fa3bb"/>
+  <path d="M22 28 C 30 33, 60 33, 68 28 C 66 32, 58 35, 45 35.5 C 32 35, 24 32, 22 28 Z" fill="#2b2b3a" opacity="0.22"/>
+  <circle cx="39" cy="13" r="3" fill="#2b2b3a"/>
+  <circle cx="38.2" cy="12.2" r="0.9" fill="#ffffff"/>
+  <circle cx="51" cy="13" r="3" fill="#2b2b3a"/>
+  <circle cx="50.2" cy="12.2" r="0.9" fill="#ffffff"/>
+</svg>
